@@ -29,7 +29,7 @@
     },
     "49de440b101d": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - AI Compilers",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556942068",
       "location": "",
@@ -47,29 +47,29 @@
     },
     "fcceefb03986": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-28T07:11:33.383269+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer/Sr. Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557022605",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "d22473aec17e": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-28T07:11:33.383269+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer/ Principal Software Engineer - Copilot CLI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556872425",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "178fa83126fc": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-28T07:11:33.383269+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - Backend",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556952551",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "652162015218": {
@@ -191,29 +191,29 @@
     },
     "57e5b15f1c25": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-28T07:11:33.383269+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer/Sr. Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557022605",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "c5766a2075d1": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-28T07:11:33.383269+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer/ Principal Software Engineer - Copilot CLI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556872425",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "92e5f020cb94": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-28T07:11:33.383269+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - Backend",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556952551",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "71b61be30c95": {
@@ -519,7 +519,7 @@
       "title": "Senior Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557070431",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "1a91ac5db988": {
@@ -645,7 +645,7 @@
       "title": "Full Stack Software Engineer II and Senior Software Engineer- Microsoft Security - Multiple roles",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556990414",
       "location": "Israel, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "a72d98402d31": {
@@ -699,7 +699,7 @@
       "title": "Full Stack Software Engineer II and Senior Software Engineer- Microsoft Security - Multiple roles",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556990414",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "433ee6e1a70f": {
@@ -1109,20 +1109,20 @@
     },
     "efff579bfbde": {
       "first_seen_at": "2026-09-12T10:25:55.372195+00:00",
-      "last_seen_at": "2026-11-19T15:31:31.291665+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer, M365 Enterprise Search Platform",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556980984",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "b9f8346e9a05": {
       "first_seen_at": "2026-09-12T10:25:55.372195+00:00",
-      "last_seen_at": "2026-11-19T15:31:31.291665+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer, M365 Enterprise Search Platform",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556980984",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "90eed52b6577": {
@@ -1433,7 +1433,7 @@
     },
     "cb02086c94a7": {
       "first_seen_at": "2026-09-22T16:40:22.485439+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II and Senior Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556981927",
       "location": "United States, Washington, Redmond + 1 more",
@@ -1442,7 +1442,7 @@
     },
     "d4a65ce6d69f": {
       "first_seen_at": "2026-09-22T16:40:22.485439+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II and Senior Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556981927",
       "location": "",
@@ -1788,7 +1788,7 @@
       "title": "Senior Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557070431",
       "location": "Czech Republic, Prague, Prague",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "70c55b9ccf66": {
@@ -1797,7 +1797,7 @@
       "title": "Senior Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557070431",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "23992f552c39": {
@@ -1824,7 +1824,7 @@
       "title": "Senior Software Engineer, Billing GitHub",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557026434",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "0e1e4a657e97": {
@@ -1833,7 +1833,7 @@
       "title": "Compiler Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556629151",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "18b1a293ebd0": {
@@ -1878,7 +1878,7 @@
       "title": "Senior Software Engineer, Billing GitHub",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557026434",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "6ceb8bac23d0": {
@@ -1887,7 +1887,7 @@
       "title": "Compiler Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556629151",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "1bf227bb65a8": {
@@ -1914,7 +1914,7 @@
       "title": "Backend Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557072714",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "79e0e2417418": {
@@ -1923,7 +1923,7 @@
       "title": "Backend Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557072714",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "dfba2ad42469": {
@@ -1941,7 +1941,7 @@
       "title": "software engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557074918",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "fca8fe3d3d7a": {
@@ -2279,7 +2279,7 @@
     },
     "b9f4838e75f7": {
       "first_seen_at": "2026-11-03T13:55:13.556022+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer & Senior Software Engineer - Visual Studio",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557053169",
       "location": "Czech Republic, Prague, Prague",
@@ -2288,7 +2288,7 @@
     },
     "695f18c0e735": {
       "first_seen_at": "2026-11-03T13:55:13.556022+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer & Senior Software Engineer - Visual Studio",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557053169",
       "location": "",
@@ -2369,7 +2369,7 @@
     },
     "813febdcd115": {
       "first_seen_at": "2026-11-05T05:59:51.481464+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II(s) + Senior Software Engineer(s)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557053367",
       "location": "United States, Washington, Redmond",
@@ -2378,7 +2378,7 @@
     },
     "bf4e69f7ce32": {
       "first_seen_at": "2026-11-05T05:59:51.481464+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer(s) + Senior Software Engineer(s)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557053368",
       "location": "United States, Washington, Redmond",
@@ -2387,7 +2387,7 @@
     },
     "1e915069c891": {
       "first_seen_at": "2026-11-05T05:59:51.481464+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II(s) + Senior Software Engineer(s)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557053367",
       "location": "",
@@ -2396,7 +2396,7 @@
     },
     "ed49e5789c8e": {
       "first_seen_at": "2026-11-05T05:59:51.481464+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer(s) + Senior Software Engineer(s)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557053368",
       "location": "",
@@ -2432,20 +2432,20 @@
     },
     "699f41de01dc": {
       "first_seen_at": "2026-11-09T05:39:03.485231+00:00",
-      "last_seen_at": "2026-11-18T00:48:39.666941+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer, Cloud Platform",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557050009",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "21952e0c62e4": {
       "first_seen_at": "2026-11-09T05:39:03.485231+00:00",
-      "last_seen_at": "2026-11-20T00:28:39.275142+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer, ML & Distributed Systems",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556952147",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "2b122a416d02": {
@@ -2468,11 +2468,11 @@
     },
     "093b7ae95bd3": {
       "first_seen_at": "2026-11-09T05:39:03.485231+00:00",
-      "last_seen_at": "2026-11-18T00:48:39.666941+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer, Ads Platform",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556945467",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "c7f3b6ab8b04": {
@@ -2486,20 +2486,20 @@
     },
     "d57d235545b7": {
       "first_seen_at": "2026-11-09T05:39:03.485231+00:00",
-      "last_seen_at": "2026-11-18T00:48:39.666941+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer, Cloud Platform",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557050009",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "4b41c45a8296": {
       "first_seen_at": "2026-11-09T05:39:03.485231+00:00",
-      "last_seen_at": "2026-11-20T00:28:39.275142+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer, ML & Distributed Systems",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556952147",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "17b16b1e2302": {
@@ -2522,11 +2522,11 @@
     },
     "938f761ae7c7": {
       "first_seen_at": "2026-11-09T05:39:03.485231+00:00",
-      "last_seen_at": "2026-11-18T00:48:39.666941+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer, Ads Platform",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556945467",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "031f5700c200": {
@@ -2643,7 +2643,7 @@
       "title": "Software Engineer II and Senior Software Engineer (Mutiple Positions)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557071317",
       "location": "United States, Washington, Redmond + 1 more",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "0d830d73fd9d": {
@@ -2670,7 +2670,7 @@
       "title": "Software Engineer II and Senior Software Engineer (Mutiple Positions)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557071317",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "c2aef754133d": {
@@ -2805,7 +2805,7 @@
       "title": "Principal Software Engineer - Entra",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557044224",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "27e7c20954f4": {
@@ -2823,25 +2823,25 @@
       "title": "Principal Software Engineer - Entra",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557044224",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "bf55fac4a0f2": {
       "first_seen_at": "2026-11-16T15:21:34.093484+00:00",
-      "last_seen_at": "2026-11-18T00:48:39.666941+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer - Linux Platform Engineer (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557072824",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "57a77f2081c2": {
       "first_seen_at": "2026-11-16T15:21:34.093484+00:00",
-      "last_seen_at": "2026-11-18T00:48:39.666941+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Senior Software Engineer - Linux Platform Engineer (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557072824",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "01199dbd0298": {
@@ -2850,7 +2850,7 @@
       "title": "Software Engineer II & Senior Software Engineer - (CoreAI Speech, Translation, and Data Platforms)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557070150",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "624a31acdc97": {
@@ -2859,34 +2859,34 @@
       "title": "Software Engineer II & Senior Software Engineer - (CoreAI Speech, Translation, and Data Platforms)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557070150",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "9096e98bd128": {
       "first_seen_at": "2026-11-18T00:48:39.666941+00:00",
-      "last_seen_at": "2026-11-27T20:56:47.648433+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II & Senior Software Engineer - AI Inference and Serving (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055973",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "2168a48a3e22": {
       "first_seen_at": "2026-11-18T00:48:39.666941+00:00",
-      "last_seen_at": "2026-11-27T20:56:47.648433+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II & Senior Software Engineer - AI Inference and Serving (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055973",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "94c7e3c2f3d3": {
       "first_seen_at": "2026-11-18T15:25:44.406163+00:00",
-      "last_seen_at": "2026-11-27T20:56:47.648433+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II & Senior Software Engineer - AI Training Systems (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055912",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "ae3de2b44cc5": {
@@ -2900,11 +2900,11 @@
     },
     "b54c80716900": {
       "first_seen_at": "2026-11-18T15:25:44.406163+00:00",
-      "last_seen_at": "2026-11-27T20:56:47.648433+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II & Senior Software Engineer - AI Training Systems (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055912",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "886d472690dd": {
@@ -2922,16 +2922,16 @@
       "title": "Senior Software Engineer / Software Engineer 2 - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557075309",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "73dfd4af97aa": {
       "first_seen_at": "2026-11-19T00:06:19.495525+00:00",
-      "last_seen_at": "2026-11-19T15:31:31.291665+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer, Distributed Systems",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557022611",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "969edc482c88": {
@@ -2949,16 +2949,16 @@
       "title": "Senior Software Engineer / Software Engineer 2 - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557075309",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "e447a222dc13": {
       "first_seen_at": "2026-11-19T00:06:19.495525+00:00",
-      "last_seen_at": "2026-11-19T15:31:31.291665+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Principal Software Engineer, Distributed Systems",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557022611",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "77d34aaf0e7d": {
@@ -3030,7 +3030,7 @@
       "title": "Software Engineer - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557073165",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "8394c5208f38": {
@@ -3039,7 +3039,7 @@
       "title": "Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557074918",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "509a0ff2afb4": {
@@ -3048,12 +3048,12 @@
       "title": "Software Engineer - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557073165",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "2e51723d39d4": {
       "first_seen_at": "2026-11-26T07:43:53.713202+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - AI Accelerator Networking",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557079338",
       "location": "United States, Washington, Redmond + 2 more",
@@ -3062,9 +3062,27 @@
     },
     "35678cece475": {
       "first_seen_at": "2026-11-26T07:43:53.713202+00:00",
-      "last_seen_at": "2026-11-28T19:47:08.540956+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - AI Accelerator Networking",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557079338",
+      "location": "",
+      "active": true,
+      "excluded": false
+    },
+    "12d9651b87bf": {
+      "first_seen_at": "2026-11-29T06:43:39.920145+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
+      "title": "Senior Software Engineer - Backend Services - Commerce",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557076503",
+      "location": "United States, Washington, Redmond",
+      "active": true,
+      "excluded": true
+    },
+    "acfb8011341f": {
+      "first_seen_at": "2026-11-29T06:43:39.920145+00:00",
+      "last_seen_at": "2026-11-29T06:43:39.920145+00:00",
+      "title": "Senior Software Engineer - Backend Services - Commerce",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557076503",
       "location": "",
       "active": true,
       "excluded": false
