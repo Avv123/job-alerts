@@ -150,7 +150,7 @@
       "title": "Sr. Software Engineer - Security/Kernel",
       "url": "https://careers.nutanix.com/en/jobs/33090/sr-software-engineer-securitykernel/",
       "location": "San Jose, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7005bf0b3c34": {
@@ -159,7 +159,7 @@
       "title": "Sr. Software Engineer - Kernel",
       "url": "https://careers.nutanix.com/en/jobs/33089/sr-software-engineer-kernel/",
       "location": "San Jose, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "1c27cc6804c1": {
@@ -168,7 +168,7 @@
       "title": "MTS 3 (Golang + Linux + Infrastructure + Backend) | 4\u20136 Years Bengalore",
       "url": "https://careers.nutanix.com/en/jobs/33148/mts-3-golang-plus-linux-plus-infrastructure-plus-backend-4-6-years-bengalore/",
       "location": "Bangalore, India",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

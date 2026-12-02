@@ -647,6 +647,42 @@
       "location": "",
       "active": false,
       "excluded": true
+    },
+    "846ac0eabf51": {
+      "first_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "last_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "title": "Staff Software Engineer - AV labs",
+      "url": "https://jobs.uber.com/en/jobs/302997/",
+      "location": "",
+      "active": true,
+      "excluded": true
+    },
+    "2e9a44ef8ed8": {
+      "first_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "last_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "title": "Sr Software Engineer - ML Engineer",
+      "url": "https://jobs.uber.com/en/jobs/304958/",
+      "location": "",
+      "active": true,
+      "excluded": true
+    },
+    "4118cbc3b5de": {
+      "first_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "last_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "title": "Sr Software Engineer (iOS)",
+      "url": "https://jobs.uber.com/en/jobs/305245/",
+      "location": "",
+      "active": true,
+      "excluded": true
+    },
+    "759063b9890e": {
+      "first_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "last_seen_at": "2026-12-02T01:49:36.262169+00:00",
+      "title": "Staff Software Engineer - iOS Platform",
+      "url": "https://jobs.uber.com/en/jobs/305380/",
+      "location": "",
+      "active": true,
+      "excluded": true
     }
   }
 }
