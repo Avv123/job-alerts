@@ -654,7 +654,7 @@
       "title": "Staff Software Engineer - AV labs",
       "url": "https://jobs.uber.com/en/jobs/302997/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "2e9a44ef8ed8": {
@@ -663,7 +663,7 @@
       "title": "Sr Software Engineer - ML Engineer",
       "url": "https://jobs.uber.com/en/jobs/304958/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "4118cbc3b5de": {
@@ -672,7 +672,7 @@
       "title": "Sr Software Engineer (iOS)",
       "url": "https://jobs.uber.com/en/jobs/305245/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "759063b9890e": {
@@ -681,7 +681,7 @@
       "title": "Staff Software Engineer - iOS Platform",
       "url": "https://jobs.uber.com/en/jobs/305380/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

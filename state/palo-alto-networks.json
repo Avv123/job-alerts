@@ -1601,6 +1601,15 @@
       "location": "Santa Clara, California, United States of America",
       "active": false,
       "excluded": true
+    },
+    "488a9afe9f77": {
+      "first_seen_at": "2026-12-03T06:44:56.615380+00:00",
+      "last_seen_at": "2026-12-03T06:44:56.615380+00:00",
+      "title": "Senior Manager, Software Engineering (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-manager-software-engineering-cortex/47263/104099478608",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
     }
   }
 }
