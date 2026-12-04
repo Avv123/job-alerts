@@ -65,11 +65,11 @@
     },
     "07966762a73d": {
       "first_seen_at": "2026-09-10T04:03:21.870442+00:00",
-      "last_seen_at": "2026-11-03T23:04:15.963157+00:00",
+      "last_seen_at": "2026-12-04T07:40:03.174948+00:00",
       "title": "Sr Software Engineer - Engineer",
-      "url": "https://jobs.uber.com/en/jobs/300939/",
+      "url": "https://jobs.uber.com/en/jobs/305444/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "0aea82e61402": {
@@ -182,11 +182,11 @@
     },
     "1744a46891eb": {
       "first_seen_at": "2026-09-22T04:16:38.872201+00:00",
-      "last_seen_at": "2026-09-22T21:06:18.561793+00:00",
+      "last_seen_at": "2026-12-04T07:40:03.174948+00:00",
       "title": "Software Engineer II - Backend",
       "url": "https://jobs.uber.com/en/jobs/302438/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "24b66a06cd24": {
@@ -299,11 +299,11 @@
     },
     "c4f5c2f1ea6b": {
       "first_seen_at": "2026-10-09T22:28:41.823110+00:00",
-      "last_seen_at": "2026-10-09T22:28:41.823110+00:00",
+      "last_seen_at": "2026-12-04T07:40:03.174948+00:00",
       "title": "Software Engineer II, Data Infrastructure - AV Labs",
-      "url": "https://jobs.uber.com/en/jobs/302991/",
+      "url": "https://jobs.uber.com/en/jobs/305858/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "251799dd3086": {
@@ -682,6 +682,15 @@
       "url": "https://jobs.uber.com/en/jobs/305380/",
       "location": "",
       "active": false,
+      "excluded": true
+    },
+    "f241e4d5f771": {
+      "first_seen_at": "2026-12-04T07:40:03.174948+00:00",
+      "last_seen_at": "2026-12-04T07:40:03.174948+00:00",
+      "title": "Sr Software Engineer - Computer Vision",
+      "url": "https://jobs.uber.com/en/jobs/305659/",
+      "location": "",
+      "active": true,
       "excluded": true
     }
   }

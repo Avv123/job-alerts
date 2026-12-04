@@ -1608,6 +1608,15 @@
       "title": "Senior Manager, Software Engineering (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-manager-software-engineering-cortex/47263/104099478608",
       "location": "Santa Clara, California, United States of America",
+      "active": false,
+      "excluded": true
+    },
+    "abd7011b01dd": {
+      "first_seen_at": "2026-12-04T07:40:03.174948+00:00",
+      "last_seen_at": "2026-12-04T07:40:03.174948+00:00",
+      "title": "Senior Staff Software Engineer \u2013 Go and PKI for Next-Gen CA (Private PKI & Identity)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer-go-and-pki-for-next-gen-ca-private-pki-and-identity/47263/104157175536",
+      "location": "Santa Clara, California, United States of America",
       "active": true,
       "excluded": true
     }

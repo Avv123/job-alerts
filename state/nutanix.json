@@ -170,6 +170,15 @@
       "location": "Bangalore, India",
       "active": false,
       "excluded": true
+    },
+    "738883851066": {
+      "first_seen_at": "2026-12-04T07:40:03.174948+00:00",
+      "last_seen_at": "2026-12-04T07:40:03.174948+00:00",
+      "title": "Medior Software Engineer on Hybrid Cloud DataStore",
+      "url": "https://careers.nutanix.com/en/jobs/33155/medior-software-engineer-on-hybrid-cloud-datastore/",
+      "location": "Belgrade, Serbia",
+      "active": true,
+      "excluded": true
     }
   }
 }
