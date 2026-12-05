@@ -173,7 +173,7 @@
     },
     "738883851066": {
       "first_seen_at": "2026-12-04T07:40:03.174948+00:00",
-      "last_seen_at": "2026-12-04T20:34:08.509120+00:00",
+      "last_seen_at": "2026-12-05T06:59:50.861414+00:00",
       "title": "Medior Software Engineer on Hybrid Cloud DataStore",
       "url": "https://careers.nutanix.com/en/jobs/33155/medior-software-engineer-on-hybrid-cloud-datastore/",
       "location": "Belgrade, Serbia",
@@ -185,6 +185,15 @@
       "last_seen_at": "2026-12-04T20:34:08.509120+00:00",
       "title": "Software Engineer - NKP",
       "url": "https://careers.nutanix.com/en/jobs/33177/software-engineer-nkp/",
+      "location": "Vancouver, Canada",
+      "active": false,
+      "excluded": true
+    },
+    "f24bd3a40355": {
+      "first_seen_at": "2026-12-05T06:59:50.861414+00:00",
+      "last_seen_at": "2026-12-05T06:59:50.861414+00:00",
+      "title": "Software Engineer 2 - AI MLOps - Kubernetes Platform",
+      "url": "https://careers.nutanix.com/en/jobs/33177/software-engineer-2-ai-mlops-kubernetes-platform/",
       "location": "Vancouver, Canada",
       "active": true,
       "excluded": true
