@@ -1622,7 +1622,7 @@
     },
     "6c9c97e40a6c": {
       "first_seen_at": "2026-12-06T20:11:28.121002+00:00",
-      "last_seen_at": "2026-12-06T20:11:28.121002+00:00",
+      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
       "title": "Manager, AI Software Engineering (CORA AI- Agentic Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/manager-ai-software-engineering-cora-ai-agentic-platform/47263/103216427824",
       "location": "Petach Tikva, Israel",
@@ -1635,7 +1635,7 @@
       "title": "Manager, AI Software Engineering (CORA AI- Agentic Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/manager-ai-software-engineering-cora-ai-agentic-platform/47263/103216427824",
       "location": "Petah Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
