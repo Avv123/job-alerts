@@ -1644,7 +1644,7 @@
       "title": "Principal Software Engineer (Full Stack- Prisma Browser)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-full-stack-prisma-browser/47263/104308167872",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "24b566cb64f2": {
@@ -1652,6 +1652,24 @@
       "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior/ Principal Backend Engineer - Data & AI Security (Cortex Cloud)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-backend-engineer-data-and-ai-security-cortex-cloud/47263/96174882000",
+      "location": "Tel Aviv-Yafo, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "28fb25162a66": {
+      "first_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "last_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "title": "Principal/ Senior Backend Engineer - Data Classification",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-backend-engineer-data-classification/47263/97478981200",
+      "location": "Tel Aviv-Yafo, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "6d7edd0b3f64": {
+      "first_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "last_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "title": "Principal/Senior Principal Software Engineer- Cortex Detection team",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-principal-software-engineer-cortex-detection-team/47263/104332547680",
       "location": "Tel Aviv-Yafo, Israel",
       "active": true,
       "excluded": true
