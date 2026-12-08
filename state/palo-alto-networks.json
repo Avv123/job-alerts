@@ -1626,7 +1626,7 @@
       "title": "Manager, AI Software Engineering (CORA AI- Agentic Platform)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/manager-ai-software-engineering-cora-ai-agentic-platform/47263/103216427824",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7b3e6dad888e": {
@@ -1636,6 +1636,24 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/manager-ai-software-engineering-cora-ai-agentic-platform/47263/103216427824",
       "location": "Petah Tikva, Israel",
       "active": false,
+      "excluded": true
+    },
+    "775700909bf9": {
+      "first_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "title": "Principal Software Engineer (Full Stack- Prisma Browser)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-full-stack-prisma-browser/47263/104308167872",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "24b566cb64f2": {
+      "first_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "title": "Senior/ Principal Backend Engineer - Data & AI Security (Cortex Cloud)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-principal-backend-engineer-data-and-ai-security-cortex-cloud/47263/96174882000",
+      "location": "Tel Aviv-Yafo, Israel",
+      "active": true,
       "excluded": true
     }
   }

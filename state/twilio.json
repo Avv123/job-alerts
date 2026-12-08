@@ -47,7 +47,7 @@
     },
     "8056276": {
       "first_seen_at": "2026-08-31T23:55:46.964068+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior Software Engineer, Identity",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8056276",
       "location": "Remote - US",
@@ -65,7 +65,7 @@
     },
     "8007449": {
       "first_seen_at": "2026-08-31T23:55:46.964068+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior/Staff Applied Research Software Engineer",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
       "location": "Remote - India",
@@ -227,7 +227,7 @@
     },
     "7782805": {
       "first_seen_at": "2026-08-31T23:55:46.964068+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Staff Software Engineer (L4) Data Platform",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/7782805",
       "location": "Remote - US",
@@ -308,7 +308,7 @@
     },
     "8240288": {
       "first_seen_at": "2026-09-29T22:05:06.900545+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Staff Software Engineer (L4)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
       "location": "Remote - Ireland",
@@ -353,11 +353,11 @@
     },
     "8026211": {
       "first_seen_at": "2026-10-06T22:32:50.195635+00:00",
-      "last_seen_at": "2026-12-04T07:40:03.174948+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Platform Access (L2)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8026211",
       "location": "Remote - US",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "8267554": {
@@ -434,7 +434,7 @@
     },
     "8131089": {
       "first_seen_at": "2026-11-17T01:46:31.209026+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, (P2)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
       "location": "Remote - US",
@@ -443,7 +443,7 @@
     },
     "8393931": {
       "first_seen_at": "2026-11-18T00:48:39.666941+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Staff, Fullstack Software Engineer (P4)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8393931",
       "location": "Remote - US",
@@ -461,7 +461,7 @@
     },
     "8405809": {
       "first_seen_at": "2026-11-20T23:51:38.757183+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer (L2) Supernetwork",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405809",
       "location": "Remote - Ireland",
@@ -470,7 +470,7 @@
     },
     "8405807": {
       "first_seen_at": "2026-11-20T23:51:38.757183+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer (L2) SuperNetwork",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
       "location": "Remote - Estonia",
@@ -497,7 +497,7 @@
     },
     "8406767": {
       "first_seen_at": "2026-12-02T01:49:36.262169+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior Manager, Software Engineering (L5)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8406767",
       "location": "Bengaluru, India",
@@ -506,7 +506,7 @@
     },
     "8405803": {
       "first_seen_at": "2026-12-02T01:49:36.262169+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Development Engineer 3",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
       "location": "Remote - US",
@@ -524,7 +524,7 @@
     },
     "8443786": {
       "first_seen_at": "2026-12-04T20:34:08.509120+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Development Engineer (L2)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
       "location": "Remote - Colombia",
@@ -533,7 +533,7 @@
     },
     "8443790": {
       "first_seen_at": "2026-12-04T20:34:08.509120+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Development Engineer (L3)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8443790",
       "location": "Remote - Colombia",
@@ -542,7 +542,7 @@
     },
     "8443792": {
       "first_seen_at": "2026-12-04T20:34:08.509120+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Development Engineer (L3)",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8443792",
       "location": "Remote - Colombia",
@@ -551,7 +551,7 @@
     },
     "8266975": {
       "first_seen_at": "2026-12-05T06:59:50.861414+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Developer Software Engineer, P2",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8266975",
       "location": "Remote - US",
@@ -560,7 +560,7 @@
     },
     "8447760": {
       "first_seen_at": "2026-12-05T06:59:50.861414+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Staff Software Engineer, Backend",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
       "location": "Remote - US",
@@ -569,10 +569,28 @@
     },
     "7993959": {
       "first_seen_at": "2026-12-06T06:50:47.649958+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior / Staff Applied Research Software Engineer - Emerging Tech",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/7993959",
       "location": "Remote - US",
+      "active": true,
+      "excluded": true
+    },
+    "8448058": {
+      "first_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "title": "Architect, Software Engineering",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8448058",
+      "location": "Remote - US",
+      "active": true,
+      "excluded": true
+    },
+    "8456952": {
+      "first_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "title": "Staff, Software Engineer (L4)",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8456952",
+      "location": "Remote - Canada",
       "active": true,
       "excluded": true
     }

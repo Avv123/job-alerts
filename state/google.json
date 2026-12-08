@@ -29,7 +29,7 @@
     },
     "9dd52d81e79c": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer",
       "url": "https://www.google.com/about/careers/applications/jobs/results/96324196090421958-software-engineer?q=software%20engineer",
       "location": "",
@@ -51,12 +51,12 @@
       "title": "Senior Software Engineer",
       "url": "https://www.google.com/about/careers/applications/jobs/results/100233715841409734-senior-software-engineer?q=software%20engineer",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "5134a0accf0d": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Early Career (For Women in Tech Candidates)",
       "url": "https://www.google.com/about/careers/applications/jobs/results/80313547497579206-software-engineer-early-career-for-women-in-tech-candidates?q=software%20engineer",
       "location": "",
@@ -65,7 +65,7 @@
     },
     "a7de668e12f4": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Compilers, Runtimes and Toolchains, Early Career",
       "url": "https://www.google.com/about/careers/applications/jobs/results/111182182432547526-software-engineer-compilers-runtimes-and-toolchains-early-career?q=software%20engineer",
       "location": "",
@@ -137,7 +137,7 @@
     },
     "810095c88b2a": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, People with Disabilities",
       "url": "https://www.google.com/about/careers/applications/jobs/results/121178240002728646-software-engineer-people-with-disabilities?q=software%20engineer",
       "location": "",
@@ -164,7 +164,7 @@
     },
     "07ecd53fe879": {
       "first_seen_at": "2026-09-07T12:05:42.827095+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Languages and Platforms",
       "url": "https://www.google.com/about/careers/applications/jobs/results/73877665135633094-software-engineer-languages-and-platforms?q=software%20engineer",
       "location": "",
@@ -245,7 +245,7 @@
     },
     "cba6c361ac71": {
       "first_seen_at": "2026-09-14T12:21:34.968127+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer (For Women in Tech Candidates)",
       "url": "https://www.google.com/about/careers/applications/jobs/results/135157584154763974-software-engineer-for-women-in-tech-candidates?q=software%20engineer",
       "location": "",
@@ -407,11 +407,11 @@
     },
     "0a2bc54c6ff8": {
       "first_seen_at": "2026-09-29T22:05:06.900545+00:00",
-      "last_seen_at": "2026-12-05T06:59:50.861414+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, AI/Machine Learning,  PhD, Early Career, 2027 Start",
       "url": "https://www.google.com/about/careers/applications/jobs/results/123087196289671878-software-engineer-aimachine-learning-phd-early-career-2027-start?q=software%20engineer",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "71a888729a6f": {
@@ -645,12 +645,12 @@
       "title": "Senior Software Engineer, AI Productivity Team",
       "url": "https://www.google.com/about/careers/applications/jobs/results/104252750815994566-senior-software-engineer-ai-productivity-team?q=software%20engineer",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "fa72da419140": {
       "first_seen_at": "2026-11-06T23:04:23.838767+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Knowledge Catalog Data Products",
       "url": "https://www.google.com/about/careers/applications/jobs/results/75184274717713094-software-engineer-knowledge-catalog-data-products?q=software%20engineer",
       "location": "",
@@ -668,7 +668,7 @@
     },
     "209e7b81b82c": {
       "first_seen_at": "2026-11-10T01:22:07.344547+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior Software Engineer, Cloud- Foundation and Security Platform (multiple openings)",
       "url": "https://www.google.com/about/careers/applications/jobs/results/140241645441295046-senior-software-engineer-cloud-foundation-and-security-platform-multiple-openings?q=software%20engineer",
       "location": "",
@@ -677,7 +677,7 @@
     },
     "88064abea314": {
       "first_seen_at": "2026-11-10T01:22:07.344547+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior Software Engineer, Cloud Workspace (multiple openings)",
       "url": "https://www.google.com/about/careers/applications/jobs/results/72804199263281862-senior-software-engineer-cloud-workspace-multiple-openings?q=software%20engineer",
       "location": "",
@@ -695,7 +695,7 @@
     },
     "8f57ba5d7237": {
       "first_seen_at": "2026-11-10T14:41:36.035954+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Android App Security, Content Abuse",
       "url": "https://www.google.com/about/careers/applications/jobs/results/107937787658805958-software-engineer-android-app-security-content-abuse?q=software%20engineer",
       "location": "",
@@ -713,7 +713,7 @@
     },
     "69aca08aa458": {
       "first_seen_at": "2026-11-16T15:21:34.093484+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Research Software Engineer, Protein Design, DeepMind",
       "url": "https://www.google.com/about/careers/applications/jobs/results/97546513718092486-research-software-engineer-protein-design-deepmind?q=software%20engineer",
       "location": "",
@@ -731,7 +731,7 @@
     },
     "012dd92be05f": {
       "first_seen_at": "2026-11-17T15:45:28.309851+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Finance and Growth Platform, Payments",
       "url": "https://www.google.com/about/careers/applications/jobs/results/121474841675997894-software-engineer-finance-and-growth-platform-payments?q=software%20engineer",
       "location": "",
@@ -740,7 +740,7 @@
     },
     "b08ecd20dad8": {
       "first_seen_at": "2026-11-18T15:25:44.406163+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer III, Google Payments, Growth",
       "url": "https://www.google.com/about/careers/applications/jobs/results/121021413388624582-software-engineer-iii-google-payments-growth?q=software%20engineer",
       "location": "",
@@ -749,7 +749,7 @@
     },
     "287afa61a2ae": {
       "first_seen_at": "2026-11-20T00:28:39.275142+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer, Engineering Productivity",
       "url": "https://www.google.com/about/careers/applications/jobs/results/90108472175010502-software-engineer-engineering-productivity?q=software%20engineer",
       "location": "",
@@ -758,7 +758,7 @@
     },
     "48e3122dcda7": {
       "first_seen_at": "2026-11-20T00:28:39.275142+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Staff Software Engineer, Verification Engineering",
       "url": "https://www.google.com/about/careers/applications/jobs/results/112546205963035334-staff-software-engineer-verification-engineering?q=software%20engineer",
       "location": "",
@@ -776,7 +776,7 @@
     },
     "7fd828af31c2": {
       "first_seen_at": "2026-11-23T23:39:39.896546+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer Manager II, Diagnostics Infrastructure",
       "url": "https://www.google.com/about/careers/applications/jobs/results/78213568838673094-software-engineer-manager-ii-diagnostics-infrastructure?q=software%20engineer",
       "location": "",
@@ -785,7 +785,7 @@
     },
     "466f762c8afb": {
       "first_seen_at": "2026-11-26T07:43:53.713202+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Software Engineer III, Security and Privacy",
       "url": "https://www.google.com/about/careers/applications/jobs/results/103264171751023302-software-engineer-iii-security-and-privacy?q=software%20engineer",
       "location": "",
@@ -794,12 +794,21 @@
     },
     "e3b11eba2eab": {
       "first_seen_at": "2026-12-04T20:34:08.509120+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
       "title": "Senior Software Engineer, AI/ML GenAI, Google Ads",
       "url": "https://www.google.com/about/careers/applications/jobs/results/77965803986526918-senior-software-engineer-aiml-genai-google-ads?q=software%20engineer",
       "location": "",
       "active": true,
       "excluded": true
+    },
+    "56367775f275": {
+      "first_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "last_seen_at": "2026-12-08T01:40:48.851907+00:00",
+      "title": "Software Engineer, BMC software, Platforms, Google Cloud",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/83114877068944070-software-engineer-bmc-software-platforms-google-cloud?q=software%20engineer",
+      "location": "",
+      "active": true,
+      "excluded": false
     }
   }
 }
