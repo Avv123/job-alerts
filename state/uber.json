@@ -101,11 +101,11 @@
     },
     "d076e51650ee": {
       "first_seen_at": "2026-09-15T21:05:13.674891+00:00",
-      "last_seen_at": "2026-10-25T20:39:02.644353+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
       "title": "Sr Software Engineer - Delivery Matching",
       "url": "https://jobs.uber.com/en/jobs/302459/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "f2cd308d8054": {
@@ -692,6 +692,24 @@
       "location": "",
       "active": false,
       "excluded": true
+    },
+    "9041c45873ef": {
+      "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "title": "Sr Software Engineer, iOS- UberEat Mobile Platform",
+      "url": "https://jobs.uber.com/en/jobs/304440/",
+      "location": "",
+      "active": true,
+      "excluded": true
+    },
+    "82d556caac82": {
+      "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "title": "Software Engineer II - Android, Mobile Networking",
+      "url": "https://jobs.uber.com/en/jobs/305990/",
+      "location": "",
+      "active": true,
+      "excluded": false
     }
   }
 }

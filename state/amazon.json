@@ -2,9 +2,9 @@
   "jobs": {
     "9dd52d81e79c": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
       "title": "Software Engineer",
-      "url": "https://www.amazon.jobs/en/jobs/10386857/software-engineer",
+      "url": "https://atoz.amazon/en-us/jobs/job/10386857",
       "location": "",
       "active": true,
       "excluded": false
@@ -15,14 +15,14 @@
       "title": "Software Engineer I",
       "url": "https://www.amazon.jobs/en/jobs/10608848/software-engineer-i",
       "location": "San Francisco, CA, USA",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "2df5a96dffeb": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
       "title": "Principal Software Engineer",
-      "url": "https://www.amazon.jobs/en/jobs/10583518/principal-software-engineer",
+      "url": "https://atoz.amazon/en-us/jobs/job/3133471",
       "location": "",
       "active": true,
       "excluded": true
@@ -83,9 +83,9 @@
     },
     "1b79308b2c6a": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
       "title": "Software Engineer I",
-      "url": "https://www.amazon.jobs/en/jobs/10608848/software-engineer-i",
+      "url": "https://atoz.amazon/en-us/jobs/job/10608848",
       "location": "",
       "active": true,
       "excluded": false
@@ -195,7 +195,7 @@
       "title": "Embedded Software Engineer, Graviton",
       "url": "https://www.amazon.jobs/en/jobs/10570339/embedded-software-engineer-graviton",
       "location": "Tel Aviv, ISR",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "c98ddc909940": {
@@ -222,7 +222,7 @@
       "title": "Embedded Software Engineer, Graviton",
       "url": "https://www.amazon.jobs/en/jobs/10570339/embedded-software-engineer-graviton",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "9c4d3c95f6b3": {
@@ -456,7 +456,7 @@
       "title": "Principal Software Engineer",
       "url": "https://www.amazon.jobs/en/jobs/10583518/principal-software-engineer",
       "location": "Seattle, WA, USA",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "1fb56f4ca2d4": {
@@ -465,7 +465,7 @@
       "title": "Principal Software Engineer",
       "url": "https://www.amazon.jobs/en/jobs/10583518/principal-software-engineer",
       "location": "Tel Aviv, ISR",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "4403c697d8f2": {
@@ -510,7 +510,7 @@
       "title": "Sr. Software Engineer",
       "url": "https://www.amazon.jobs/en/jobs/10617966/sr-software-engineer",
       "location": "Bengaluru, KA, IND",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "54313778827b": {
@@ -519,23 +519,23 @@
       "title": "Robotics Software Engineer, Velocity",
       "url": "https://www.amazon.jobs/en/jobs/10620583/robotics-software-engineer-velocity",
       "location": "Westborough, MA, USA",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "5a2b0f63e801": {
       "first_seen_at": "2026-12-04T07:40:03.174948+00:00",
-      "last_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
       "title": "Sr. Software Engineer",
-      "url": "https://www.amazon.jobs/en/jobs/10617966/sr-software-engineer",
+      "url": "https://atoz.amazon/en-us/jobs/job/10617966",
       "location": "",
       "active": true,
       "excluded": true
     },
     "da08637a512e": {
       "first_seen_at": "2026-12-04T07:40:03.174948+00:00",
-      "last_seen_at": "2026-12-08T17:57:17.943387+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
       "title": "Robotics Software Engineer, Velocity",
-      "url": "https://www.amazon.jobs/en/jobs/10620583/robotics-software-engineer-velocity",
+      "url": "https://atoz.amazon/en-us/jobs/job/10620583",
       "location": "",
       "active": true,
       "excluded": true

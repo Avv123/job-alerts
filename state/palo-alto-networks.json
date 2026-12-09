@@ -1662,7 +1662,7 @@
       "title": "Principal/ Senior Backend Engineer - Data Classification",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-backend-engineer-data-classification/47263/97478981200",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "6d7edd0b3f64": {
@@ -1671,6 +1671,33 @@
       "title": "Principal/Senior Principal Software Engineer- Cortex Detection team",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-senior-principal-software-engineer-cortex-detection-team/47263/104332547680",
       "location": "Tel Aviv-Yafo, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "cd4fc3639fed": {
+      "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "11c101ad8adc": {
+      "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "title": "Principal Software Engineer (Quantum-Safe Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-quantum-safe-security/47263/104357858832",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "aab5e0d319a1": {
+      "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "title": "Sr. Principal Software Engineer (Quantum-Safe Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
+      "location": "Santa Clara, California, United States of America",
       "active": true,
       "excluded": true
     }
