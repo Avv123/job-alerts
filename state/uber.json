@@ -105,7 +105,7 @@
       "title": "Sr Software Engineer - Delivery Matching",
       "url": "https://jobs.uber.com/en/jobs/302459/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "f2cd308d8054": {
@@ -326,11 +326,11 @@
     },
     "8bc24d076c1e": {
       "first_seen_at": "2026-10-13T00:25:48.716183+00:00",
-      "last_seen_at": "2026-10-23T21:24:11.453362+00:00",
+      "last_seen_at": "2026-12-09T20:21:35.414266+00:00",
       "title": "Software Engineer II - Compute",
       "url": "https://jobs.uber.com/en/jobs/303284/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "f7aa9a25e6a5": {
@@ -699,7 +699,7 @@
       "title": "Sr Software Engineer, iOS- UberEat Mobile Platform",
       "url": "https://jobs.uber.com/en/jobs/304440/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "82d556caac82": {
@@ -708,8 +708,26 @@
       "title": "Software Engineer II - Android, Mobile Networking",
       "url": "https://jobs.uber.com/en/jobs/305990/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
+    },
+    "ac8057985d6f": {
+      "first_seen_at": "2026-12-09T20:21:35.414266+00:00",
+      "last_seen_at": "2026-12-09T20:21:35.414266+00:00",
+      "title": "Staff Software Engineer - Data Platform",
+      "url": "https://jobs.uber.com/en/jobs/305876/",
+      "location": "",
+      "active": true,
+      "excluded": true
+    },
+    "848e03fe1ca7": {
+      "first_seen_at": "2026-12-09T20:21:35.414266+00:00",
+      "last_seen_at": "2026-12-09T20:21:35.414266+00:00",
+      "title": "Sr Software Engineer - Membership",
+      "url": "https://jobs.uber.com/en/jobs/303943/",
+      "location": "",
+      "active": true,
+      "excluded": true
     }
   }
 }
