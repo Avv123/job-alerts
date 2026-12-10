@@ -20,9 +20,9 @@
     },
     "6060ef078e08": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-09T20:21:35.414266+00:00",
+      "last_seen_at": "2026-12-10T13:56:46.630534+00:00",
       "title": "Staff Software Engineer",
-      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/102296004304",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104043748128",
       "location": "Mountain View, California",
       "active": true,
       "excluded": true
@@ -47,11 +47,11 @@
     },
     "835cadcfd51e": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-11-06T23:04:23.838767+00:00",
+      "last_seen_at": "2026-12-10T13:56:46.630534+00:00",
       "title": "Staff Software Engineer",
-      "url": "https://jobs.intuit.com/job/new-york/staff-software-engineer/27595/101589379936",
+      "url": "https://jobs.intuit.com/job/mountain-view/staff-software-engineer/27595/104043748128",
       "location": "New York, New York",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "d253cb5b48ef": {
@@ -141,7 +141,7 @@
       "title": "Senior Software Engineer",
       "url": "https://jobs.intuit.com/job/mountain-view/senior-software-engineer/27595/103117897344",
       "location": "Mountain View, California",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "536900d92ca0": {
@@ -209,7 +209,7 @@
     },
     "4a2d18503f7c": {
       "first_seen_at": "2026-10-06T22:32:50.195635+00:00",
-      "last_seen_at": "2026-12-09T20:21:35.414266+00:00",
+      "last_seen_at": "2026-12-10T13:56:46.630534+00:00",
       "title": "Software Engineer 2",
       "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-2/27595/101906816688",
       "location": "Mountain View, California",
@@ -263,12 +263,21 @@
     },
     "9dd52d81e79c": {
       "first_seen_at": "2026-11-13T23:25:20.458596+00:00",
-      "last_seen_at": "2026-12-09T20:21:35.414266+00:00",
+      "last_seen_at": "2026-12-10T13:56:46.630534+00:00",
       "title": "Software Engineer",
       "url": "https://jobs.intuit.com/job/san-diego/software-engineer/27595/103261394672",
       "location": "",
       "active": true,
       "excluded": false
+    },
+    "987418d2c991": {
+      "first_seen_at": "2026-12-10T13:56:46.630534+00:00",
+      "last_seen_at": "2026-12-10T13:56:46.630534+00:00",
+      "title": "Senior Software Engineer",
+      "url": "https://jobs.intuit.com/job/san-diego/senior-software-engineer/27595/104096209984",
+      "location": "San Diego, California",
+      "active": true,
+      "excluded": true
     }
   }
 }
