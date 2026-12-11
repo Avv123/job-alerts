@@ -780,7 +780,7 @@
       "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-engineer-secrets-manager-saas/47263/104383381232",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "8c3a8f584c0e": {
@@ -1707,7 +1707,7 @@
       "title": "Sr Staff IT Software Engineer - AI & Full Stack",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-it-software-engineer-ai-and-full-stack/47263/104418120544",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "334751712ab1": {
@@ -1716,7 +1716,7 @@
       "title": "Sr Principal Software Engineer- Data Pipelines (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/sr-principal-software-engineer-data-pipelines-cortex/47263/103381104592",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "aec24a49161c": {
@@ -1725,7 +1725,7 @@
       "title": "Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/staff-software-engineer-quantum-safe-security/47263/104404989840",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
