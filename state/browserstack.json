@@ -1,3 +1,22 @@
 {
-  "jobs": {}
+  "jobs": {
+    "/job/India-Remote/Senior-SDE---Customer-Engineering---Automation-Testing---Selenium----Pre-sales---Post-sales--_JR103820-1": {
+      "first_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "last_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
+      "url": "https://browserstack.wd3.myworkdayjobs.com/External/job/India-Remote/Senior-SDE---Customer-Engineering---Automation-Testing---Selenium----Pre-sales---Post-sales--_JR103820-1",
+      "location": "India Remote",
+      "active": true,
+      "excluded": true
+    },
+    "/job/India-Remote/Senior-SDE---Customer-Engineering---Automation-Testing---Selenium----Pre-sales---Post-sales--_JR103808": {
+      "first_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "last_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
+      "url": "https://browserstack.wd3.myworkdayjobs.com/External/job/India-Remote/Senior-SDE---Customer-Engineering---Automation-Testing---Selenium----Pre-sales---Post-sales--_JR103808",
+      "location": "India Remote",
+      "active": true,
+      "excluded": true
+    }
+  }
 }
