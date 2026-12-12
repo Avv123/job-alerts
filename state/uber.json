@@ -60,7 +60,7 @@
       "title": "Software Engineer II - Engineer",
       "url": "https://jobs.uber.com/en/jobs/303177/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "07966762a73d": {
@@ -227,11 +227,11 @@
     },
     "28a80c6a9507": {
       "first_seen_at": "2026-09-25T11:33:11.849372+00:00",
-      "last_seen_at": "2026-12-06T20:11:28.121002+00:00",
+      "last_seen_at": "2026-12-12T05:35:09.708116+00:00",
       "title": "Staff Software Engineer - Engineer",
-      "url": "https://jobs.uber.com/en/jobs/305035/",
+      "url": "https://jobs.uber.com/en/jobs/305984/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "670fe7972eee": {
@@ -258,7 +258,7 @@
       "title": "Sr Software Engineer",
       "url": "https://jobs.uber.com/en/jobs/305943/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "b28ea42dfb05": {
@@ -434,11 +434,11 @@
     },
     "e3c3fbb8414b": {
       "first_seen_at": "2026-10-21T04:07:51.705571+00:00",
-      "last_seen_at": "2026-11-11T05:36:09.282897+00:00",
+      "last_seen_at": "2026-12-12T05:35:09.708116+00:00",
       "title": "Software Engineer II",
-      "url": "https://jobs.uber.com/en/jobs/302541/",
+      "url": "https://jobs.uber.com/en/jobs/305740/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "1d85baeba5bd": {
@@ -744,7 +744,7 @@
       "title": "Staff Software Engineer - Merchant Leads Engagement",
       "url": "https://jobs.uber.com/en/jobs/305926/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

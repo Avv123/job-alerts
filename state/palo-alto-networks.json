@@ -1727,6 +1727,33 @@
       "location": "Santa Clara, California, United States of America",
       "active": false,
       "excluded": true
+    },
+    "4841a200837b": {
+      "first_seen_at": "2026-12-12T05:35:09.708116+00:00",
+      "last_seen_at": "2026-12-12T05:35:09.708116+00:00",
+      "title": "Principal Software Engineer (API)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-api/47263/104495056464",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "2f21cc72ef2c": {
+      "first_seen_at": "2026-12-12T05:35:09.708116+00:00",
+      "last_seen_at": "2026-12-12T05:35:09.708116+00:00",
+      "title": "Principal Software Engineer (CM & Infra)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-cm-and-infra/47263/104489390992",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "ab70c3118494": {
+      "first_seen_at": "2026-12-12T05:35:09.708116+00:00",
+      "last_seen_at": "2026-12-12T05:35:09.708116+00:00",
+      "title": "Senior Staff Software Engineer (Configuration Management)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer-configuration-management/47263/104489390960",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
     }
   }
 }
