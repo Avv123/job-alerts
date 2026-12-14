@@ -80,6 +80,15 @@
       "location": "Bengaluru",
       "active": false,
       "excluded": true
+    },
+    "4762060005": {
+      "first_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "title": "Lead Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+      "location": "Bengaluru",
+      "active": true,
+      "excluded": true
     }
   }
 }

@@ -668,7 +668,7 @@
     },
     "bbc749e98d67": {
       "first_seen_at": "2026-10-04T21:07:07.253359+00:00",
-      "last_seen_at": "2026-12-13T12:45:45.805690+00:00",
+      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
       "title": "Principal Software Engineer (Secure Agentic AI)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
       "location": "Petach Tikva, Israel",
@@ -1730,7 +1730,7 @@
     },
     "4841a200837b": {
       "first_seen_at": "2026-12-12T05:35:09.708116+00:00",
-      "last_seen_at": "2026-12-13T12:45:45.805690+00:00",
+      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
       "title": "Principal Software Engineer (API)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-api/47263/104495056464",
       "location": "Santa Clara, California, United States of America",
@@ -1743,7 +1743,7 @@
       "title": "Principal Software Engineer (CM & Infra)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-cm-and-infra/47263/104489390992",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "ab70c3118494": {
@@ -1752,7 +1752,7 @@
       "title": "Senior Staff Software Engineer (Configuration Management)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer-configuration-management/47263/104489390960",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "0edd0561167f": {
@@ -1761,6 +1761,24 @@
       "title": "Principal Software Engineer (Secure Agentic AI)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
       "location": "Petah Tikva, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "657a643e8292": {
+      "first_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "title": "Senior Software Engineer -Issues & Cases (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
+      "location": "Tel Aviv-Yafo, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "7f2b908dc2f1": {
+      "first_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "title": "Senior Software Engineer -Issues & Cases (Cortex)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
+      "location": "Tel Aviv, Israel",
       "active": true,
       "excluded": true
     }

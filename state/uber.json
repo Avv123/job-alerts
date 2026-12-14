@@ -438,7 +438,7 @@
       "title": "Software Engineer II",
       "url": "https://jobs.uber.com/en/jobs/305740/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "1d85baeba5bd": {
@@ -749,9 +749,18 @@
     },
     "462298bab023": {
       "first_seen_at": "2026-12-13T12:45:45.805690+00:00",
-      "last_seen_at": "2026-12-13T12:45:45.805690+00:00",
+      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
       "title": "Staff Software Engineer, Applied AI (Uber Mobility)",
       "url": "https://jobs.uber.com/en/jobs/305984/",
+      "location": "",
+      "active": true,
+      "excluded": true
+    },
+    "af7fb42d3d46": {
+      "first_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "title": "Sr Software Engineer - Security",
+      "url": "https://jobs.uber.com/en/jobs/305986/",
       "location": "",
       "active": true,
       "excluded": true
