@@ -753,7 +753,7 @@
       "title": "Staff Software Engineer, Applied AI (Uber Mobility)",
       "url": "https://jobs.uber.com/en/jobs/305984/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "af7fb42d3d46": {
@@ -762,7 +762,7 @@
       "title": "Sr Software Engineer - Security",
       "url": "https://jobs.uber.com/en/jobs/305986/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

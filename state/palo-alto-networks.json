@@ -672,7 +672,7 @@
       "title": "Principal Software Engineer (Secure Agentic AI)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-secure-agentic-ai/47263/104509074256",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "a7a858244b69": {
@@ -1676,11 +1676,11 @@
     },
     "cd4fc3639fed": {
       "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
-      "last_seen_at": "2026-12-09T03:34:22.235178+00:00",
+      "last_seen_at": "2026-12-15T09:52:31.509306+00:00",
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "11c101ad8adc": {
@@ -1734,7 +1734,7 @@
       "title": "Principal Software Engineer (API)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-api/47263/104495056464",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "2f21cc72ef2c": {
@@ -1770,7 +1770,7 @@
       "title": "Senior Software Engineer -Issues & Cases (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7f2b908dc2f1": {
@@ -1779,6 +1779,15 @@
       "title": "Senior Software Engineer -Issues & Cases (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
       "location": "Tel Aviv, Israel",
+      "active": false,
+      "excluded": true
+    },
+    "532b7f4a2e68": {
+      "first_seen_at": "2026-12-15T09:52:31.509306+00:00",
+      "last_seen_at": "2026-12-15T09:52:31.509306+00:00",
+      "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
+      "location": "Santa Clara, California, United States",
       "active": true,
       "excluded": true
     }
