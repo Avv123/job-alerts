@@ -1680,7 +1680,7 @@
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "11c101ad8adc": {
@@ -1788,6 +1788,33 @@
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States",
+      "active": false,
+      "excluded": true
+    },
+    "b5cbdadaec50": {
+      "first_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "last_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "title": "Sr Manager, Software Engineering (L7 Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "9e55fe3e8aa3": {
+      "first_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "last_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "title": "Senior AI IT Software Engineer",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-ai-it-software-engineer/47263/101671426688",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "221653291d73": {
+      "first_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "last_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "title": "Sr Manager, Software Engineering (L7 Security)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
+      "location": "",
       "active": true,
       "excluded": true
     }

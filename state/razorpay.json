@@ -47,7 +47,7 @@
     },
     "4746961005": {
       "first_seen_at": "2026-10-23T11:19:53.350316+00:00",
-      "last_seen_at": "2026-12-15T09:52:31.509306+00:00",
+      "last_seen_at": "2026-12-16T05:46:45.195472+00:00",
       "title": "Lead Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4746961005",
       "location": "Bengaluru",
@@ -86,6 +86,15 @@
       "last_seen_at": "2026-12-15T09:52:31.509306+00:00",
       "title": "Lead Software Development Engineer",
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+      "location": "Bengaluru",
+      "active": false,
+      "excluded": true
+    },
+    "4764674005": {
+      "first_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "last_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "title": "Lead Software Development Engineer",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005",
       "location": "Bengaluru",
       "active": true,
       "excluded": true

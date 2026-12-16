@@ -195,7 +195,7 @@
       "title": "Software Engineer 2 - AI MLOps - Kubernetes Platform",
       "url": "https://careers.nutanix.com/en/jobs/33177/software-engineer-2-ai-mlops-kubernetes-platform/",
       "location": "Vancouver, Canada",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "ad83245941a3": {
@@ -204,7 +204,7 @@
       "title": "Software Engineer (Nutanix Database Service/4-7 years of experience)",
       "url": "https://careers.nutanix.com/en/jobs/33179/software-engineer-nutanix-database-service4-7-years-of-experience/",
       "location": "Belgrade, Serbia",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
