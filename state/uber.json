@@ -56,7 +56,7 @@
     },
     "e66b2ada0506": {
       "first_seen_at": "2026-09-10T04:03:21.870442+00:00",
-      "last_seen_at": "2026-12-16T05:46:45.195472+00:00",
+      "last_seen_at": "2026-12-16T17:01:09.179758+00:00",
       "title": "Software Engineer II - Engineer",
       "url": "https://jobs.uber.com/en/jobs/305930/",
       "location": "",
@@ -339,7 +339,7 @@
       "title": "Staff Software Engineer - Search Platform",
       "url": "https://jobs.uber.com/en/jobs/305846/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "89c4f9374bcb": {
@@ -515,11 +515,11 @@
     },
     "960da520ff24": {
       "first_seen_at": "2026-10-28T12:29:10.978509+00:00",
-      "last_seen_at": "2026-10-28T12:29:10.978509+00:00",
+      "last_seen_at": "2026-12-16T17:01:09.179758+00:00",
       "title": "Sr Software Engineer - Backend",
-      "url": "https://jobs.uber.com/en/jobs/303882/",
+      "url": "https://jobs.uber.com/en/jobs/305845/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "b90e920ef796": {
