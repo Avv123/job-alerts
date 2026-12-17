@@ -11,9 +11,9 @@
     },
     "09f5db73b1e9": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Principal Backend Software Engineer",
-      "url": "https://www.atlassian.com/company/careers/details/25577",
+      "url": "https://www.atlassian.com/company/careers/details/32421",
       "location": "Bengaluru or Remote",
       "active": true,
       "excluded": true
@@ -47,7 +47,7 @@
     },
     "e6fd573be853": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Fullstack Software Engineer, DX",
       "url": "https://www.atlassian.com/company/careers/details/26664",
       "location": "San Francisco or Remote",
@@ -105,7 +105,7 @@
       "title": "Principal Backend Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/25577",
       "location": "San Francisco or Remote",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "79e0e2417418": {
@@ -182,7 +182,7 @@
     },
     "8628ec77362e": {
       "first_seen_at": "2026-09-15T04:21:04.681030+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer, 2027 Graduate U.S.",
       "url": "https://www.atlassian.com/company/careers/details/25813",
       "location": "",
@@ -191,7 +191,7 @@
     },
     "2e81d01ac76e": {
       "first_seen_at": "2026-09-15T11:27:57.785437+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/31203",
       "location": "Sydney or Remote",
@@ -200,7 +200,7 @@
     },
     "8b8207f90a6c": {
       "first_seen_at": "2026-09-15T21:05:13.674891+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer, 2027 Graduate Canada",
       "url": "https://www.atlassian.com/company/careers/details/26070",
       "location": "Canada",
@@ -299,7 +299,7 @@
     },
     "1afc23a26667": {
       "first_seen_at": "2026-09-22T16:40:22.485439+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Frontend Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/27184",
       "location": "Remote or Remote",
@@ -416,7 +416,7 @@
     },
     "a1c5bf948616": {
       "first_seen_at": "2026-10-01T05:12:41.910109+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/31203",
       "location": "Bengaluru or Remote",
@@ -425,7 +425,7 @@
     },
     "e82fde17672d": {
       "first_seen_at": "2026-10-01T05:12:41.910109+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Frontend Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/27184",
       "location": "Canada or Remote",
@@ -470,7 +470,7 @@
     },
     "a44a69df98c0": {
       "first_seen_at": "2026-10-07T05:19:58.078842+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/31203",
       "location": "",
@@ -510,7 +510,7 @@
       "title": "Senior Backend Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/27790",
       "location": "San Francisco or Remote",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "a5a2bfef7619": {
@@ -519,7 +519,7 @@
       "title": "Senior Full Stack Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/25546",
       "location": "San Francisco or Remote",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "997d6793d6cc": {
@@ -560,7 +560,7 @@
     },
     "ae359cd62151": {
       "first_seen_at": "2026-10-19T04:06:11.282430+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Backend Software Engineer, DX",
       "url": "https://www.atlassian.com/company/careers/details/27730",
       "location": "Remote or Remote",
@@ -600,7 +600,7 @@
       "title": "Backend Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/27794",
       "location": "Canada or Remote",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "e56d75468600": {
@@ -609,7 +609,7 @@
       "title": "Senior Backend Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/27790",
       "location": "Canada or Remote",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "37b497ce0c01": {
@@ -650,7 +650,7 @@
     },
     "ca922f488f36": {
       "first_seen_at": "2026-10-23T16:48:40.904935+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Principal Software Engineer JIRA Search",
       "url": "https://www.atlassian.com/company/careers/details/27121",
       "location": "Bengaluru or Remote",
@@ -690,7 +690,7 @@
       "title": "Senior Full Stack Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/25546",
       "location": "Canada or Remote",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "dc69dacc9187": {
@@ -722,7 +722,7 @@
     },
     "e2bd7a9a07f3": {
       "first_seen_at": "2026-10-28T12:29:10.978509+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer - Trusted Data Platform",
       "url": "https://www.atlassian.com/company/careers/details/26751",
       "location": "Remote or Remote",
@@ -821,7 +821,7 @@
     },
     "042347da3d95": {
       "first_seen_at": "2026-11-04T14:06:55.711550+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer- Data Platform",
       "url": "https://www.atlassian.com/company/careers/details/27078",
       "location": "Sydney or Remote",
@@ -848,11 +848,11 @@
     },
     "035462dd1de9": {
       "first_seen_at": "2026-11-06T23:04:23.838767+00:00",
-      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Principal Software Engineer - Encryption",
       "url": "https://www.atlassian.com/company/careers/details/26552",
       "location": "Bengaluru or Remote",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "fa3787ad495c": {
@@ -866,7 +866,7 @@
     },
     "7282995d7088": {
       "first_seen_at": "2026-12-10T13:56:46.630534+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer",
       "url": "https://www.atlassian.com/company/careers/details/31203",
       "location": "San Francisco or Remote",
@@ -875,7 +875,7 @@
     },
     "112f88cac372": {
       "first_seen_at": "2026-12-10T13:56:46.630534+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Backend Software Engineer, Core Data Platform",
       "url": "https://www.atlassian.com/company/careers/details/31134",
       "location": "San Francisco or Remote",
@@ -884,7 +884,7 @@
     },
     "afc511d9c854": {
       "first_seen_at": "2026-12-10T13:56:46.630534+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Full Stack Software Engineer (Multiple Positions)",
       "url": "https://www.atlassian.com/company/careers/details/31101",
       "location": "San Francisco or Remote",
@@ -911,9 +911,9 @@
     },
     "15b7407be3c1": {
       "first_seen_at": "2026-12-16T17:01:09.179758+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Principal Backend Software Engineer",
-      "url": "https://www.atlassian.com/company/careers/details/25577",
+      "url": "https://www.atlassian.com/company/careers/details/32421",
       "location": "London or Remote",
       "active": true,
       "excluded": true

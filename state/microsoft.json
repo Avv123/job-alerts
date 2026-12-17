@@ -29,7 +29,7 @@
     },
     "49de440b101d": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - AI Compilers",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556942068",
       "location": "",
@@ -56,16 +56,16 @@
     },
     "d22473aec17e": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-16T17:01:09.179758+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer/ Principal Software Engineer - Copilot CLI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556872425",
       "location": "United States, Washington, Redmond",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "178fa83126fc": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - Backend",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556952551",
       "location": "United States, Washington, Redmond",
@@ -200,16 +200,16 @@
     },
     "c5766a2075d1": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-16T17:01:09.179758+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer/ Principal Software Engineer - Copilot CLI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556872425",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "92e5f020cb94": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II and/or Senior Software Engineer - Backend",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556952551",
       "location": "",
@@ -267,7 +267,7 @@
       "title": "Software Engineer II",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557075113",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "643dbd2c8ef0": {
@@ -294,7 +294,7 @@
       "title": "Software Engineer II",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557075113",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "7725f11a928a": {
@@ -375,7 +375,7 @@
       "title": "Senior Software Engineer - Responsible AI - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556860172",
       "location": "United States, California, Mountain View + 1 more",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "8b567a19c977": {
@@ -447,7 +447,7 @@
       "title": "Senior Software Engineer - Responsible AI - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556860172",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "29933ed6c2b2": {
@@ -623,11 +623,11 @@
     },
     "3b15d5a26b44": {
       "first_seen_at": "2026-09-06T10:39:26.572295+00:00",
-      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
-      "title": "Sr. Software Engineer - CTJ - Poly",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Sr. Software Engineer - CTJ - POLY",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557070491",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "f6dc8b025883": {
@@ -641,7 +641,7 @@
     },
     "cab028f46eef": {
       "first_seen_at": "2026-09-08T16:23:30.341811+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Full Stack Software Engineer II and Senior Software Engineer- Microsoft Security - Multiple roles",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556990414",
       "location": "Israel, Multiple Locations, Multiple Locations",
@@ -695,7 +695,7 @@
     },
     "309cfbb5f2a9": {
       "first_seen_at": "2026-09-08T16:23:30.341811+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Full Stack Software Engineer II and Senior Software Engineer- Microsoft Security - Multiple roles",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556990414",
       "location": "",
@@ -726,7 +726,7 @@
       "title": "Software Engineer II - Full Stack",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557078476",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "3f744cf32009": {
@@ -1190,11 +1190,11 @@
     },
     "d1e4698ec6f1": {
       "first_seen_at": "2026-09-15T11:27:57.785437+00:00",
-      "last_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II - CTJ - Poly",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557112921",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556995326",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "ac9b8d40d7b5": {
@@ -1433,7 +1433,7 @@
     },
     "cb02086c94a7": {
       "first_seen_at": "2026-09-22T16:40:22.485439+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II and Senior Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556981927",
       "location": "United States, Washington, Redmond + 1 more",
@@ -1442,7 +1442,7 @@
     },
     "d4a65ce6d69f": {
       "first_seen_at": "2026-09-22T16:40:22.485439+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II and Senior Software Engineer",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556981927",
       "location": "",
@@ -1658,11 +1658,11 @@
     },
     "da3718fc256b": {
       "first_seen_at": "2026-10-03T04:44:49.052895+00:00",
-      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
-      "title": "Sr. Software Engineer - CTJ - Poly",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Sr. Software Engineer - CTJ - POLY",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557070491",
       "location": "United States, Virginia, Reston + 1 more",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "37f58a338735": {
@@ -1730,11 +1730,11 @@
     },
     "3499eaeae04f": {
       "first_seen_at": "2026-10-05T23:55:15.055691+00:00",
-      "last_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II - CTJ - Poly",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557112921",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556995326",
       "location": "United States, Virginia, Reston + 2 more",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "461370ac174f": {
@@ -1986,7 +1986,7 @@
       "title": "Software Engineer II - Operating Systems (OS) Software/Hardware Optimization",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557022343",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7b7ad81af111": {
@@ -1995,7 +1995,7 @@
       "title": "Software Engineer II - Operating Systems (OS) Software/Hardware Optimization",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557022343",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "d2e2d4fcd837": {
@@ -2076,7 +2076,7 @@
       "title": "Senior Software Engineer - CoreAI (Foundry Observability)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556982639",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7df758674dae": {
@@ -2085,7 +2085,7 @@
       "title": "Senior Software Engineer - CoreAI (Foundry Observability)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556982639",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "09faae6f10ab": {
@@ -2639,7 +2639,7 @@
     },
     "a5f225ef3300": {
       "first_seen_at": "2026-11-12T14:55:32.268289+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II and Senior Software Engineer (Mutiple Positions)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557071317",
       "location": "United States, Washington, Redmond + 1 more",
@@ -2666,7 +2666,7 @@
     },
     "0b3b3b51d346": {
       "first_seen_at": "2026-11-12T14:55:32.268289+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II and Senior Software Engineer (Mutiple Positions)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557071317",
       "location": "",
@@ -2868,7 +2868,7 @@
       "title": "Software Engineer II & Senior Software Engineer - AI Inference and Serving (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055973",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "2168a48a3e22": {
@@ -2877,7 +2877,7 @@
       "title": "Software Engineer II & Senior Software Engineer - AI Inference and Serving (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055973",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "94c7e3c2f3d3": {
@@ -2895,7 +2895,7 @@
       "title": "Principal Software Engineer - AI Inference and Serving (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055971",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "b54c80716900": {
@@ -2913,12 +2913,12 @@
       "title": "Principal Software Engineer - AI Inference and Serving (CoreAI)",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557055971",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "364544217b4c": {
       "first_seen_at": "2026-11-19T00:06:19.495525+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer / Software Engineer 2 - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557075309",
       "location": "Czech Republic, Multiple Locations, Multiple Locations",
@@ -2945,7 +2945,7 @@
     },
     "2ca5e99ad110": {
       "first_seen_at": "2026-11-19T00:06:19.495525+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Senior Software Engineer / Software Engineer 2 - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557075309",
       "location": "",
@@ -3161,7 +3161,7 @@
     },
     "410bc4c20280": {
       "first_seen_at": "2026-12-08T01:40:48.851907+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II & Sr. Software Engineer- OneFleet Team - CTJ - POLY",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557115307",
       "location": "United States, Virginia, Reston + 2 more",
@@ -3170,7 +3170,7 @@
     },
     "b2040c427903": {
       "first_seen_at": "2026-12-08T01:40:48.851907+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II & Sr. Software Engineer- OneFleet Team - CTJ - POLY",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557115307",
       "location": "",
@@ -3224,11 +3224,11 @@
     },
     "f49b5c0f5e03": {
       "first_seen_at": "2026-12-12T21:53:00.389865+00:00",
-      "last_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Principal Software Engineer- CTJ-Poly",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557077582",
       "location": "United States, Virginia, Reston + 2 more",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "5dafc362dd4d": {
@@ -3260,11 +3260,11 @@
     },
     "d1b18425bfc5": {
       "first_seen_at": "2026-12-12T21:53:00.389865+00:00",
-      "last_seen_at": "2026-12-12T21:53:00.389865+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Principal Software Engineer- CTJ-Poly",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557077582",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "48e39e2c7a9a": {
@@ -3287,16 +3287,16 @@
     },
     "cbda7dcd45be": {
       "first_seen_at": "2026-12-14T07:33:11.780661+00:00",
-      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer - CTJ - TS/SCI",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557132054",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "bb0b6cfdaaa4": {
       "first_seen_at": "2026-12-15T09:52:31.509306+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II & Sr. Software Engineer - CTJ - Poly",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557132058",
       "location": "United States, Virginia, Reston + 2 more",
@@ -3305,7 +3305,7 @@
     },
     "f3b0a11dac3c": {
       "first_seen_at": "2026-12-15T09:52:31.509306+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II & Sr. Software Engineer - CTJ - Poly",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557132058",
       "location": "",
@@ -3327,7 +3327,7 @@
       "title": "Software Engineer II - Backend",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557112994",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "238a2dd75508": {
@@ -3336,7 +3336,7 @@
       "title": "Software Engineer II - Full Stack",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557078476",
       "location": "United States, Washington, Redmond",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "1f13440b6255": {
@@ -3345,7 +3345,7 @@
       "title": "Software Engineer II, App Service Environment - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557109136",
       "location": "United States, Washington, Redmond + 1 more",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "1744a46891eb": {
@@ -3354,7 +3354,7 @@
       "title": "Software Engineer II - Backend",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557112994",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "fba372458da9": {
@@ -3363,12 +3363,12 @@
       "title": "Software Engineer II, App Service Environment - CoreAI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557109136",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "874c323b0318": {
       "first_seen_at": "2026-12-16T23:53:49.492257+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II/Senior Software Engineer - CTJ - TS/SCI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557139028",
       "location": "United States, Virginia, Reston + 3 more",
@@ -3377,9 +3377,63 @@
     },
     "95b637b58b46": {
       "first_seen_at": "2026-12-16T23:53:49.492257+00:00",
-      "last_seen_at": "2026-12-16T23:53:49.492257+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
       "title": "Software Engineer II/Senior Software Engineer - CTJ - TS/SCI",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557139028",
+      "location": "",
+      "active": true,
+      "excluded": false
+    },
+    "803064bffe57": {
+      "first_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Software Engineer II/Senior Software Engineer - CTJ - TS/SCI",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139028",
+      "location": "United States, Virginia, Reston",
+      "active": true,
+      "excluded": true
+    },
+    "eadadcf42b71": {
+      "first_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Software Engineer - CTJ - TS/SCI",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557098591",
+      "location": "United States, Virginia, Reston + 2 more",
+      "active": true,
+      "excluded": true
+    },
+    "59040980bab6": {
+      "first_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Software Engineer II - CTJ - Poly",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556995326",
+      "location": "United States, Virginia, Reston + 3 more",
+      "active": true,
+      "excluded": true
+    },
+    "b9fb6b854ea6": {
+      "first_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Software Engineer II - CTJ - Top Secret",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557079335",
+      "location": "United States, Virginia, Reston + 1 more",
+      "active": true,
+      "excluded": true
+    },
+    "bd81e5aa6d91": {
+      "first_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Software Engineer II - CTJ - Poly",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556995326",
+      "location": "United States, Maryland, Annapolis Junction + 3 more",
+      "active": true,
+      "excluded": true
+    },
+    "edb745afd96f": {
+      "first_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "title": "Software Engineer II - CTJ - Top Secret",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557079335",
       "location": "",
       "active": true,
       "excluded": false
