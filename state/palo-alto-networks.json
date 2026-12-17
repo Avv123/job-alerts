@@ -780,7 +780,7 @@
       "title": "Senior Staff Software Engineer (Secrets Manager SAAS)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/senior-staff-software-engineer-secrets-manager-saas/47263/99799498064",
       "location": "Petach Tikva, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "8c3a8f584c0e": {
@@ -1824,7 +1824,7 @@
       "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/pune/principal-software-engineer-prisma-access-cloud-services-netsec/47263/104713345168",
       "location": "Pune, Mah\u0101r\u0101shtra, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "e6f6d8e01274": {
@@ -1833,6 +1833,15 @@
       "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/pune/principal-software-engineer-prisma-access-cloud-services-netsec/47263/104713345168",
       "location": "Pune, India",
+      "active": false,
+      "excluded": true
+    },
+    "3f3b24daeaa0": {
+      "first_seen_at": "2026-12-17T21:55:14.795419+00:00",
+      "last_seen_at": "2026-12-17T21:55:14.795419+00:00",
+      "title": "Senior Staff Software Development Engineer in Test (SDET)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/salt-lake-city/senior-staff-software-development-engineer-in-test-sdet/47263/103432956272",
+      "location": "Salt Lake City, Utah, United States of America",
       "active": true,
       "excluded": true
     }
