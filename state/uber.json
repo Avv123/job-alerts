@@ -231,7 +231,7 @@
       "title": "Staff Software Engineer - Engineer",
       "url": "https://jobs.uber.com/en/jobs/305791/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "670fe7972eee": {
@@ -767,7 +767,7 @@
     },
     "7eff647aabe1": {
       "first_seen_at": "2026-12-17T05:21:17.874701+00:00",
-      "last_seen_at": "2026-12-17T05:21:17.874701+00:00",
+      "last_seen_at": "2026-12-17T12:43:00.358992+00:00",
       "title": "Sr Software Engineer - Host Networking",
       "url": "https://jobs.uber.com/en/jobs/305880/",
       "location": "",
@@ -780,7 +780,7 @@
       "title": "Software Engineer II \u2014 Streaming Platform",
       "url": "https://jobs.uber.com/en/jobs/305660/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "482e2b42852b": {
@@ -789,7 +789,7 @@
       "title": "Sr Software Engineer - FullStack Engineer",
       "url": "https://jobs.uber.com/en/jobs/304082/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
