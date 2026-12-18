@@ -65,11 +65,11 @@
     },
     "07966762a73d": {
       "first_seen_at": "2026-09-10T04:03:21.870442+00:00",
-      "last_seen_at": "2026-12-07T07:21:50.293882+00:00",
+      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
       "title": "Sr Software Engineer - Engineer",
-      "url": "https://jobs.uber.com/en/jobs/302684/",
+      "url": "https://jobs.uber.com/en/jobs/305444/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "0aea82e61402": {
@@ -254,11 +254,11 @@
     },
     "aabdbd0f0abb": {
       "first_seen_at": "2026-09-30T22:04:33.597505+00:00",
-      "last_seen_at": "2026-12-11T09:02:26.146326+00:00",
+      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
       "title": "Sr Software Engineer",
-      "url": "https://jobs.uber.com/en/jobs/305943/",
+      "url": "https://jobs.uber.com/en/jobs/305036/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "b28ea42dfb05": {
@@ -434,11 +434,11 @@
     },
     "e3c3fbb8414b": {
       "first_seen_at": "2026-10-21T04:07:51.705571+00:00",
-      "last_seen_at": "2026-12-13T12:45:45.805690+00:00",
+      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
       "title": "Software Engineer II",
       "url": "https://jobs.uber.com/en/jobs/305740/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "1d85baeba5bd": {
@@ -791,6 +791,15 @@
       "location": "",
       "active": false,
       "excluded": true
+    },
+    "fd167a2d2207": {
+      "first_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "title": "2027 Software Engineering Internship, Chile",
+      "url": "https://jobs.uber.com/en/jobs/305814/",
+      "location": "",
+      "active": true,
+      "excluded": false
     }
   }
 }

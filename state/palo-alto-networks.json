@@ -1842,6 +1842,24 @@
       "title": "Senior Staff Software Development Engineer in Test (SDET)",
       "url": "https://jobs.paloaltonetworks.com/en/job/salt-lake-city/senior-staff-software-development-engineer-in-test-sdet/47263/103432956272",
       "location": "Salt Lake City, Utah, United States of America",
+      "active": false,
+      "excluded": true
+    },
+    "80fe8a6f76f4": {
+      "first_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "title": "Principal Software Engineer (App-ID Research and Engineering)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-app-id-research-and-engineering/47263/104750499488",
+      "location": "Santa Clara, California, United States of America",
+      "active": true,
+      "excluded": true
+    },
+    "e27adb09beba": {
+      "first_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "title": "Principal Software Engineer (App-ID Research and Engineering)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-app-id-research-and-engineering/47263/104750499488",
+      "location": "Santa Clara, California, United States",
       "active": true,
       "excluded": true
     }
