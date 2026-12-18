@@ -2,7 +2,7 @@
   "jobs": {
     "a44a69df98c0": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Senior Software Engineer",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUSFD7DDE30E2B84FF9BD6810C806DC0FE0EXTERNALENUSCC7FEDAC7DBD4FC6A54A451010726911/Senior-Software-Engineer",
       "location": "",
@@ -56,11 +56,11 @@
     },
     "90da015081c2": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-17T12:43:00.358992+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Software Engineer AI Team",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUS7F25583252D149B695A86CED4F590E49EXTERNALENUS9003F845850A4786A422EC9632FE0141/Software-Engineer-AI-Team",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "1fdbdb7b0358": {
@@ -159,7 +159,7 @@
       "title": "Software Engineer - Postgres",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUSF7DE0ACE454B4992AEE8D2DB1B232226EXTERNALENUS6E96B818235046018BDD7DDD6C4A5F6D/Software-Engineer-Postgres",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "d9333265b55d": {
@@ -168,7 +168,7 @@
       "title": "Software Engineer - Postgres",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUSF7DE0ACE454B4992AEE8D2DB1B232226EXTERNALENUS6E96B818235046018BDD7DDD6C4A5F6D/Software-Engineer-Postgres",
       "location": "Menlo Park, California, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "f6340a3836c6": {
@@ -182,7 +182,7 @@
     },
     "0aea82e61402": {
       "first_seen_at": "2026-09-30T22:04:33.597505+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Staff Software Engineer",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUS4514250A6E13401999C2DF1F586840A3EXTERNALENUS1C8DBE2C60B34D66A73F95DFFE416626/Staff-Software-Engineer",
       "location": "",
@@ -191,7 +191,7 @@
     },
     "c407e7e8fbd3": {
       "first_seen_at": "2026-09-30T22:04:33.597505+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Staff Software Engineer",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUS4514250A6E13401999C2DF1F586840A3EXTERNALENUS1C8DBE2C60B34D66A73F95DFFE416626/Staff-Software-Engineer",
       "location": "Menlo Park, California, United States",
@@ -218,7 +218,7 @@
     },
     "b9f8f943fe5d": {
       "first_seen_at": "2026-10-31T04:56:43.054222+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Staff Software Engineer",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUS4514250A6E13401999C2DF1F586840A3EXTERNALENUS1C8DBE2C60B34D66A73F95DFFE416626/Staff-Software-Engineer",
       "location": "Bellevue, Washington, United States",
@@ -227,7 +227,7 @@
     },
     "7a5d939dc3a8": {
       "first_seen_at": "2026-11-05T14:30:41.513130+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Principal Software Engineer, Anti-Abuse",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUS7AAEAEF16C6E47D18F28481D8F7E5826EXTERNALENUS797CADBEFAD84F1DA656D14CA76D29B9/Principal-Software-Engineer-Anti-Abuse",
       "location": "",
@@ -245,7 +245,7 @@
     },
     "645a1df8e74a": {
       "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Software Development Engineer",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUS255C7F2CCC984A5F9D0BDE18028FA29AEXTERNALENUS50618CB1BD344B5B99B1DD51A4A3C457/Software-Development-Engineer",
       "location": "",
@@ -254,7 +254,7 @@
     },
     "b7d1d26dc9f1": {
       "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Senio Software Engineer",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14/Senio-Software-Engineer",
       "location": "",

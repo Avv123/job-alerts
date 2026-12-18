@@ -69,7 +69,7 @@
       "title": "Sr Software Engineer - Engineer",
       "url": "https://jobs.uber.com/en/jobs/305444/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "0aea82e61402": {
@@ -258,7 +258,7 @@
       "title": "Sr Software Engineer",
       "url": "https://jobs.uber.com/en/jobs/305036/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "b28ea42dfb05": {
@@ -438,7 +438,7 @@
       "title": "Software Engineer II",
       "url": "https://jobs.uber.com/en/jobs/305740/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "1d85baeba5bd": {
@@ -798,7 +798,7 @@
       "title": "2027 Software Engineering Internship, Chile",
       "url": "https://jobs.uber.com/en/jobs/305814/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     }
   }

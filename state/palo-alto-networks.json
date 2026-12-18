@@ -1847,7 +1847,7 @@
     },
     "80fe8a6f76f4": {
       "first_seen_at": "2026-12-18T04:47:50.218508+00:00",
-      "last_seen_at": "2026-12-18T04:47:50.218508+00:00",
+      "last_seen_at": "2026-12-18T12:19:58.979530+00:00",
       "title": "Principal Software Engineer (App-ID Research and Engineering)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-app-id-research-and-engineering/47263/104750499488",
       "location": "Santa Clara, California, United States of America",
@@ -1860,7 +1860,7 @@
       "title": "Principal Software Engineer (App-ID Research and Engineering)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/principal-software-engineer-app-id-research-and-engineering/47263/104750499488",
       "location": "Santa Clara, California, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
