@@ -506,11 +506,11 @@
     },
     "c13011902d70": {
       "first_seen_at": "2026-09-23T04:12:57.449478+00:00",
-      "last_seen_at": "2026-09-23T04:12:57.449478+00:00",
+      "last_seen_at": "2026-12-19T04:39:10.429134+00:00",
       "title": "Sr Staff IT Software Engineer",
-      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-it-software-engineer/47263/96350414864",
+      "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-it-software-engineer/47263/104785420240",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "63b0f2754644": {
@@ -1869,7 +1869,7 @@
       "title": "Senior Software Engineer Secrets Hub",
       "url": "https://jobs.paloaltonetworks.com/en/job/sofia/senior-software-engineer-secrets-hub/47263/104764986192",
       "location": "Sofia, Bulgaria",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
