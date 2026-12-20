@@ -2,7 +2,7 @@
   "jobs": {
     "9dd52d81e79c": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-20T11:52:13.472806+00:00",
+      "last_seen_at": "2026-12-20T17:04:11.083329+00:00",
       "title": "Software Engineer",
       "url": "https://atoz.amazon/en-us/jobs/job/10386857",
       "location": "",
@@ -20,7 +20,7 @@
     },
     "2df5a96dffeb": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-20T11:52:13.472806+00:00",
+      "last_seen_at": "2026-12-20T17:04:11.083329+00:00",
       "title": "Principal Software Engineer",
       "url": "https://atoz.amazon/en-us/jobs/job/3133471",
       "location": "",
@@ -83,7 +83,7 @@
     },
     "1b79308b2c6a": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-20T11:52:13.472806+00:00",
+      "last_seen_at": "2026-12-20T17:04:11.083329+00:00",
       "title": "Software Engineer I",
       "url": "https://atoz.amazon/en-us/jobs/job/10608848",
       "location": "",
@@ -132,16 +132,16 @@
       "title": "Software Engineer, EC2 Nitro",
       "url": "https://atoz.amazon/en-us/jobs/job/10430582",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "923c4c67edd1": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-20T04:28:03.958778+00:00",
+      "last_seen_at": "2026-12-20T17:04:11.083329+00:00",
       "title": "Software Engineer, DynamoDB Performance",
       "url": "https://atoz.amazon/en-us/jobs/job/10626282",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": false
     },
     "9fbeae874a0c": {
@@ -524,7 +524,7 @@
     },
     "5a2b0f63e801": {
       "first_seen_at": "2026-12-04T07:40:03.174948+00:00",
-      "last_seen_at": "2026-12-20T11:52:13.472806+00:00",
+      "last_seen_at": "2026-12-20T17:04:11.083329+00:00",
       "title": "Sr. Software Engineer",
       "url": "https://atoz.amazon/en-us/jobs/job/10617966",
       "location": "",
