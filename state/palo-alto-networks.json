@@ -1815,7 +1815,7 @@
       "title": "Sr Manager, Software Engineering (L7 Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7ca4406ee385": {
@@ -1824,7 +1824,7 @@
       "title": "Principal Software Engineer (Prisma Access, Cloud Services) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/pune/principal-software-engineer-prisma-access-cloud-services-netsec/47263/104713345168",
       "location": "Pune, Mah\u0101r\u0101shtra, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "e6f6d8e01274": {
@@ -1874,7 +1874,7 @@
     },
     "e0982fa4310c": {
       "first_seen_at": "2026-12-22T00:17:05.045609+00:00",
-      "last_seen_at": "2026-12-22T00:17:05.045609+00:00",
+      "last_seen_at": "2026-12-22T13:45:24.365493+00:00",
       "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-software-engineer-prisma-airs-netsec/47263/104893813200",
       "location": "Bangalore, Karn\u0101taka, India",
@@ -1887,7 +1887,7 @@
       "title": "Principal Software Engineer (CORTEX - AI SOC Agents)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-software-engineer-cortex-ai-soc-agents/47263/104893812512",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }

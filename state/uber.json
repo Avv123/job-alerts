@@ -74,11 +74,11 @@
     },
     "0aea82e61402": {
       "first_seen_at": "2026-09-10T20:41:34.326808+00:00",
-      "last_seen_at": "2026-12-20T21:20:13.593574+00:00",
+      "last_seen_at": "2026-12-22T13:45:24.365493+00:00",
       "title": "Staff Software Engineer",
-      "url": "https://jobs.uber.com/en/jobs/306831/",
+      "url": "https://jobs.uber.com/en/jobs/306964/",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "66e12bdbdfd7": {
@@ -186,7 +186,7 @@
       "title": "Software Engineer II - Backend",
       "url": "https://jobs.uber.com/en/jobs/302442/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": false
     },
     "24b66a06cd24": {
@@ -825,7 +825,7 @@
       "title": "Staff Software Engineer - Delivery Marketplace",
       "url": "https://jobs.uber.com/en/jobs/305034/",
       "location": "",
-      "active": true,
+      "active": false,
       "excluded": true
     }
   }
