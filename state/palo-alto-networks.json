@@ -902,11 +902,11 @@
     },
     "687c546fcee1": {
       "first_seen_at": "2026-10-18T20:23:20.581510+00:00",
-      "last_seen_at": "2026-10-19T12:42:56.162995+00:00",
+      "last_seen_at": "2026-12-22T22:53:10.476106+00:00",
       "title": "Senior Software Engineer - Data Pipelines (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-data-pipelines-cortex/47263/102126513168",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "f54c89e52a58": {
@@ -1878,7 +1878,7 @@
       "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-software-engineer-prisma-airs-netsec/47263/104893813200",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "315a992cc67a": {
@@ -1888,6 +1888,15 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/principal-software-engineer-cortex-ai-soc-agents/47263/104893812512",
       "location": "Tel Aviv-Yafo, Israel",
       "active": false,
+      "excluded": true
+    },
+    "527619660b00": {
+      "first_seen_at": "2026-12-22T22:53:10.476106+00:00",
+      "last_seen_at": "2026-12-22T22:53:10.476106+00:00",
+      "title": "Principal Software Engineer - Human & Agentic Database Access (Idira)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-human-and-agentic-database-access-idira/47263/101311779744",
+      "location": "Petach Tikva, Israel",
+      "active": true,
       "excluded": true
     }
   }

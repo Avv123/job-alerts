@@ -215,6 +215,15 @@
       "location": "Vancouver, Canada",
       "active": false,
       "excluded": true
+    },
+    "5be1502cdb84": {
+      "first_seen_at": "2026-12-22T22:53:10.476106+00:00",
+      "last_seen_at": "2026-12-22T22:53:10.476106+00:00",
+      "title": "Senior Software Engineer (Nutanix Cloud Database Service)",
+      "url": "https://careers.nutanix.com/en/jobs/33250/senior-software-engineer-nutanix-cloud-database-service/",
+      "location": "Belgrade, Serbia",
+      "active": true,
+      "excluded": true
     }
   }
 }
