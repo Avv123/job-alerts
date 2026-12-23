@@ -1676,11 +1676,11 @@
     },
     "cd4fc3639fed": {
       "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
-      "last_seen_at": "2026-12-15T09:52:31.509306+00:00",
+      "last_seen_at": "2026-12-23T22:44:03.801343+00:00",
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "11c101ad8adc": {
@@ -1784,11 +1784,11 @@
     },
     "532b7f4a2e68": {
       "first_seen_at": "2026-12-15T09:52:31.509306+00:00",
-      "last_seen_at": "2026-12-15T09:52:31.509306+00:00",
+      "last_seen_at": "2026-12-23T22:44:03.801343+00:00",
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "b5cbdadaec50": {
@@ -1878,7 +1878,7 @@
       "title": "Sr. Staff Software Engineer (Prisma AIRS) - NetSec",
       "url": "https://jobs.paloaltonetworks.com/en/job/bengaluru/sr-staff-software-engineer-prisma-airs-netsec/47263/104893813200",
       "location": "Bangalore, Karn\u0101taka, India",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "315a992cc67a": {
@@ -1905,7 +1905,7 @@
       "title": "Sr Principal Software Engineer (Advanced Threat Prevention)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-advanced-threat-prevention/47263/104947235312",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "ddfde77603bc": {
