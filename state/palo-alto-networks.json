@@ -1676,7 +1676,7 @@
     },
     "cd4fc3639fed": {
       "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
-      "last_seen_at": "2026-12-23T22:44:03.801343+00:00",
+      "last_seen_at": "2026-12-24T05:36:51.240908+00:00",
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States of America",
@@ -1788,7 +1788,7 @@
       "title": "Sr. Staff Software Engineer (Quantum-Safe Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-staff-software-engineer-quantum-safe-security/47263/104357858848",
       "location": "Santa Clara, California, United States",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "b5cbdadaec50": {
@@ -1811,11 +1811,11 @@
     },
     "221653291d73": {
       "first_seen_at": "2026-12-16T05:46:45.195472+00:00",
-      "last_seen_at": "2026-12-22T00:17:05.045609+00:00",
+      "last_seen_at": "2026-12-24T05:36:51.240908+00:00",
       "title": "Sr Manager, Software Engineering (L7 Security)",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-manager-software-engineering-l7-security/47263/104659709856",
       "location": "",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "7ca4406ee385": {
