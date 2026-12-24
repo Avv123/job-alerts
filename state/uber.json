@@ -695,7 +695,7 @@
     },
     "9041c45873ef": {
       "first_seen_at": "2026-12-09T03:34:22.235178+00:00",
-      "last_seen_at": "2026-12-24T13:34:01.722129+00:00",
+      "last_seen_at": "2026-12-24T22:38:08.146229+00:00",
       "title": "Sr Software Engineer, iOS- UberEat Mobile Platform",
       "url": "https://jobs.uber.com/en/jobs/304440/",
       "location": "",
@@ -827,6 +827,15 @@
       "location": "",
       "active": false,
       "excluded": true
+    },
+    "4b7da0859b08": {
+      "first_seen_at": "2026-12-24T22:38:08.146229+00:00",
+      "last_seen_at": "2026-12-24T22:38:08.146229+00:00",
+      "title": "Senior Software Engineer - Platform Security",
+      "url": "https://jobs.uber.com/en/jobs/306839/",
+      "location": "",
+      "active": true,
+      "excluded": false
     }
   }
 }
