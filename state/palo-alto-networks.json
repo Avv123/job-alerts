@@ -1446,7 +1446,7 @@
       "title": "Senior Staff Software Engineer",
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/senior-staff-software-engineer/47263/99699014768",
       "location": "Santa Clara, California, United States of America",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "f5a25bda155d": {
@@ -1766,20 +1766,20 @@
     },
     "657a643e8292": {
       "first_seen_at": "2026-12-14T07:33:11.780661+00:00",
-      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-29T14:47:32.399050+00:00",
       "title": "Senior Software Engineer -Issues & Cases (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "7f2b908dc2f1": {
       "first_seen_at": "2026-12-14T07:33:11.780661+00:00",
-      "last_seen_at": "2026-12-14T07:33:11.780661+00:00",
+      "last_seen_at": "2026-12-29T14:47:32.399050+00:00",
       "title": "Senior Software Engineer -Issues & Cases (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
       "location": "Tel Aviv, Israel",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "532b7f4a2e68": {
@@ -1951,6 +1951,24 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/santa-clara/sr-principal-software-engineer-quantum-safe-security/47263/104350669984",
       "location": "Santa Clara, California, United States",
       "active": false,
+      "excluded": true
+    },
+    "6895e9180b76": {
+      "first_seen_at": "2026-12-29T14:47:32.399050+00:00",
+      "last_seen_at": "2026-12-29T14:47:32.399050+00:00",
+      "title": "Principal Software Engineer (SIA Cloud Infra - Idira)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-sia-cloud-infra-idira/47263/105206246960",
+      "location": "Petach Tikva, Israel",
+      "active": true,
+      "excluded": true
+    },
+    "f4d0721a2a12": {
+      "first_seen_at": "2026-12-29T14:47:32.399050+00:00",
+      "last_seen_at": "2026-12-29T14:47:32.399050+00:00",
+      "title": "Principal Software Engineer (SIA Cloud Infra - Idira)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-sia-cloud-infra-idira/47263/105206246960",
+      "location": "Petah Tikva, Israel",
+      "active": true,
       "excluded": true
     }
   }
