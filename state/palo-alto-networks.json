@@ -1770,7 +1770,7 @@
       "title": "Senior Software Engineer -Issues & Cases (Cortex)",
       "url": "https://jobs.paloaltonetworks.com/en/job/tel-aviv/senior-software-engineer-issues-and-cases-cortex/47263/104556202960",
       "location": "Tel Aviv-Yafo, Israel",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "7f2b908dc2f1": {
@@ -1955,7 +1955,7 @@
     },
     "6895e9180b76": {
       "first_seen_at": "2026-12-29T14:47:32.399050+00:00",
-      "last_seen_at": "2026-12-30T05:44:17.228708+00:00",
+      "last_seen_at": "2026-12-30T14:14:12.506225+00:00",
       "title": "Principal Software Engineer (SIA Cloud Infra - Idira)",
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-sia-cloud-infra-idira/47263/105206246960",
       "location": "Petach Tikva, Israel",
@@ -1969,6 +1969,15 @@
       "url": "https://jobs.paloaltonetworks.com/en/job/petah-tikva/principal-software-engineer-sia-cloud-infra-idira/47263/105206246960",
       "location": "Petah Tikva, Israel",
       "active": false,
+      "excluded": true
+    },
+    "baea27e1d560": {
+      "first_seen_at": "2026-12-30T14:14:12.506225+00:00",
+      "last_seen_at": "2026-12-30T14:14:12.506225+00:00",
+      "title": "Senior Software Engineer (Secure Cloud Access - Be\u2019er Sheva)",
+      "url": "https://jobs.paloaltonetworks.com/en/job/southern-district/senior-software-engineer-secure-cloud-access-be-er-sheva/47263/105237366240",
+      "location": "Be'er Sheva, Israel",
+      "active": true,
       "excluded": true
     }
   }
