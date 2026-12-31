@@ -609,42 +609,51 @@
       "title": "Senior Software Engineer",
       "url": "https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer/53377980/",
       "location": "Gurgaon, IN +1 more\u2026\t27 Dec 2026",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "ee91e74e72c5": {
       "first_seen_at": "2026-12-28T05:39:48.991067+00:00",
-      "last_seen_at": "2026-12-30T23:26:47.867853+00:00",
+      "last_seen_at": "2026-12-31T05:46:37.382339+00:00",
       "title": "Senior Software Engineer",
-      "url": "https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer/53377980/",
+      "url": "https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/53282180/",
       "location": "Bengaluru, IN\t28 Dec 2026",
       "active": true,
       "excluded": true
     },
     "d7053fa0a554": {
       "first_seen_at": "2026-12-29T14:47:32.399050+00:00",
-      "last_seen_at": "2026-12-30T23:26:47.867853+00:00",
+      "last_seen_at": "2026-12-31T05:46:37.382339+00:00",
       "title": "Senior Software Engineer",
-      "url": "https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer/53377980/",
+      "url": "https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/53282180/",
       "location": "Bengaluru, IN\t29 Dec 2026",
       "active": true,
       "excluded": true
     },
     "85431bcc9018": {
       "first_seen_at": "2026-12-30T05:44:17.228708+00:00",
-      "last_seen_at": "2026-12-30T23:26:47.867853+00:00",
+      "last_seen_at": "2026-12-31T05:46:37.382339+00:00",
       "title": "Senior Software Engineer",
-      "url": "https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer/53377980/",
+      "url": "https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/53282180/",
       "location": "Pune, IN +1 more\u2026\t30 Dec 2026",
       "active": true,
       "excluded": true
     },
     "3cd31da32d07": {
       "first_seen_at": "2026-12-30T05:44:17.228708+00:00",
-      "last_seen_at": "2026-12-30T23:26:47.867853+00:00",
+      "last_seen_at": "2026-12-31T05:46:37.382339+00:00",
       "title": "Senior Software Engineer",
-      "url": "https://careers.payu.in/PayU/job/Gurgaon-Senior-Software-Engineer/53377980/",
+      "url": "https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/53282180/",
       "location": "Bengaluru, IN\t30 Dec 2026",
+      "active": true,
+      "excluded": true
+    },
+    "c0730c028cb3": {
+      "first_seen_at": "2026-12-31T05:46:37.382339+00:00",
+      "last_seen_at": "2026-12-31T05:46:37.382339+00:00",
+      "title": "Senior Software Engineer",
+      "url": "https://careers.payu.in/PayU/job/Bengaluru-Senior-Software-Engineer/53282180/",
+      "location": "Bengaluru, IN\t31 Dec 2026",
       "active": true,
       "excluded": true
     }
