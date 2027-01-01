@@ -11,7 +11,7 @@
     },
     "ff896f8058c3": {
       "first_seen_at": "2026-09-04T16:32:01.329604+00:00",
-      "last_seen_at": "2026-12-31T23:19:25.674684+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineering",
       "url": "https://www.metacareers.com/teams/technology/software-engineering/",
       "location": "",
@@ -407,9 +407,9 @@
     },
     "64e2cab9f9f3": {
       "first_seen_at": "2026-11-20T23:51:38.757183+00:00",
-      "last_seen_at": "2026-12-31T23:19:25.674684+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer, Systems",
-      "url": "https://www.metacareers.com/profile/job_details/2033225534322260",
+      "url": "https://www.metacareers.com/profile/job_details/1957352641897209",
       "location": "Bellevue, WA",
       "active": true,
       "excluded": true
@@ -434,11 +434,11 @@
     },
     "eac619863d99": {
       "first_seen_at": "2026-11-20T23:51:38.757183+00:00",
-      "last_seen_at": "2026-12-29T14:47:32.399050+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer",
       "url": "https://www.metacareers.com/profile/job_details/1170241752590890",
       "location": "Bellevue, WA",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "f26ae1855b93": {
@@ -447,7 +447,7 @@
       "title": "Software Engineer",
       "url": "https://www.metacareers.com/profile/job_details/1583320836941861",
       "location": "New York, NY",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "dc80ecb55662": {
@@ -497,7 +497,7 @@
     },
     "01e51ab46f7c": {
       "first_seen_at": "2026-11-25T21:26:53.294936+00:00",
-      "last_seen_at": "2026-12-31T23:19:25.674684+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer, Machine Learning",
       "url": "https://www.metacareers.com/profile/job_details/1980138896302704",
       "location": "Menlo Park, CA",
@@ -528,16 +528,16 @@
       "title": "Software Engineer (Android)",
       "url": "https://www.metacareers.com/profile/job_details/3034787196888006",
       "location": "Menlo Park, CA",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "c985162d882b": {
       "first_seen_at": "2026-12-05T20:11:06.947716+00:00",
-      "last_seen_at": "2026-12-29T23:18:31.023409+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer",
-      "url": "https://www.metacareers.com/profile/job_details/960109816485944",
+      "url": "https://www.metacareers.com/profile/job_details/1170241752590890",
       "location": "Menlo Park, CA",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "0393b8712fd7": {
@@ -600,7 +600,7 @@
       "title": "Software Engineer, Ads Capacity Management (Technical Leadership)",
       "url": "https://www.metacareers.com/profile/job_details/1708516640623154",
       "location": "Sunnyvale, CA",
-      "active": true,
+      "active": false,
       "excluded": true
     },
     "5e1b9d05cb5e": {
@@ -623,11 +623,11 @@
     },
     "a249a406631a": {
       "first_seen_at": "2026-12-18T04:47:50.218508+00:00",
-      "last_seen_at": "2026-12-29T23:18:31.023409+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer - Systems",
       "url": "https://www.metacareers.com/profile/job_details/1170633928941703",
       "location": "Bellevue, WA",
-      "active": false,
+      "active": true,
       "excluded": true
     },
     "100937161948": {
@@ -686,7 +686,7 @@
     },
     "e0afc3baf2a0": {
       "first_seen_at": "2026-12-23T05:31:49.889183+00:00",
-      "last_seen_at": "2026-12-31T23:19:25.674684+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer (Systems)",
       "url": "https://www.metacareers.com/profile/job_details/1689569252609655",
       "location": "Menlo Park, CA",
@@ -722,7 +722,7 @@
     },
     "006629512003": {
       "first_seen_at": "2026-12-29T23:18:31.023409+00:00",
-      "last_seen_at": "2026-12-31T23:19:25.674684+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer, ML",
       "url": "https://www.metacareers.com/profile/job_details/1643567554209923",
       "location": "Menlo Park, CA",
@@ -731,10 +731,19 @@
     },
     "776a0ada4218": {
       "first_seen_at": "2026-12-30T05:44:17.228708+00:00",
-      "last_seen_at": "2026-12-31T23:19:25.674684+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
       "title": "Software Engineer, Android",
       "url": "https://www.metacareers.com/profile/job_details/1038090659364881",
       "location": "Menlo Park, CA",
+      "active": true,
+      "excluded": true
+    },
+    "fffd0dc0831b": {
+      "first_seen_at": "2027-01-01T06:06:49.734171+00:00",
+      "last_seen_at": "2027-01-01T06:06:49.734171+00:00",
+      "title": "Software Engineer, Android",
+      "url": "https://www.metacareers.com/profile/job_details/1038090659364881",
+      "location": "Bellevue, WA",
       "active": true,
       "excluded": true
     }
